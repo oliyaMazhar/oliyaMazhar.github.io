@@ -3,1289 +3,568 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Oliya Mazhar — AI &amp; Automation Developer Portfolio</title>
-  <meta name="description" content="Portfolio of Muhammad Oliya Mazhar — BSAI student at COMSATS University Islamabad building governed AI agents (BlackSmith), invoice extraction (Due), multi-agent triage (ASTS), web security labs (VisioSpark), and workflow automations (Aivenchy, LeadFlow)." />
+  <title>Muhammad Oliya Mazhar — AI &amp; Automation Portfolio</title>
+  <meta name="description" content="Portfolio of Muhammad Oliya Mazhar — BS Artificial Intelligence (5th Semester) at COMSATS University Islamabad. Builder of BlackSmith, Due, ASTS, VisioSpark, Aivenchy, and LeadFlow." />
   <link rel="canonical" href="https://oliya-mazhar.me/" />
 
-  <!-- Open Graph Metadata -->
-  <meta property="og:title" content="Muhammad Oliya Mazhar — AI &amp; Automation Developer" />
-  <meta property="og:description" content="Governed AI agents, workflow automations, and backend software systems. Featuring BlackSmith, Due, ASTS, VisioSpark, Aivenchy, and LeadFlow." />
+  <meta property="og:title" content="Muhammad Oliya Mazhar — AI &amp; Automation Portfolio" />
+  <meta property="og:description" content="Governed AI agents, financial extraction backends, web security labs, and client workflow automations." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://oliya-mazhar.me/" />
 
-  <!-- Monogram SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FF3B1D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='monospace' font-weight='bold' font-size='22'%3EMOM%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D13'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%23E6A145' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23E6A145' font-family='Georgia, serif' font-style='italic' font-weight='bold' font-size='26'%3Eom%3C/text%3E%3C/svg%3E" />
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
 
-  <!-- Tailwind Utility Layer + Custom Monograph Stylesheet -->
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="ambient-backdrop" aria-hidden="true"></div>
+  <div id="scroll-progress-bar" class="scroll-progress-bar" aria-hidden="true"></div>
   <a href="#main-content" class="skip-link">Skip to main content</a>
-
-  <!-- Toast Notification Mount -->
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
-  <!-- Top Sticky Header & Navigation -->
-  <header class="top-header">
-    <div class="arch-container px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
-      <!-- Brand Identity -->
+  <!-- Exhibition Navigation Header -->
+  <header class="exhibition-header">
+    <div class="max-w-[1260px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <a href="#main-content" class="flex items-center gap-2.5 no-underline group">
-          <span class="w-8 h-8 flex items-center justify-center bg-[var(--accent-signal)] text-white font-mono-tech font-bold text-xs tracking-tighter shrink-0">
-            MOM
+        <a href="#main-content" class="flex items-center gap-2.5 no-underline min-w-0">
+          <span class="w-9 h-9 rounded-xl flex items-center justify-center bg-[var(--ochre-soft)] border border-[var(--ochre)]/40 text-[var(--ochre)] font-display italic font-bold text-lg shrink-0">
+            om
           </span>
           <div class="truncate">
-            <div class="font-display font-bold text-sm tracking-tight leading-none text-[var(--text-primary)]">MUHAMMAD OLIYA MAZHAR</div>
-            <div class="font-mono-tech text-[10px] text-[var(--text-muted)] tracking-wider mt-0.5 truncate">
-              AI &amp; AUTOMATION DEVELOPER // BSAI SEM-05
-            </div>
+            <div class="font-semibold text-sm tracking-tight text-[var(--text-primary)] truncate">Muhammad Oliya Mazhar</div>
+            <div class="font-mono-tech text-[10px] text-[var(--text-muted)] truncate">BSAI 5th Sem &middot; COMSATS Islamabad</div>
           </div>
         </a>
-        <div class="hidden xl:flex items-center gap-2 pl-4 ml-2 hairline-l font-mono-tech text-[11px] text-[var(--text-secondary)]">
-          <span class="live-dot" aria-hidden="true"></span>
-          <span id="pkt-live-clock">ISLAMABAD // UTC+5</span>
+        <div class="hidden xl:flex items-center gap-2 pl-3 ml-1 border-l border-[var(--border)] text-xs text-[var(--text-muted)]">
+          <span class="beacon-dot" aria-hidden="true"></span>
+          <span id="pkt-live-clock">Islamabad, PK</span>
         </div>
       </div>
 
-      <!-- Desktop Navigation -->
-      <nav class="hidden md:flex items-center gap-5 font-mono-tech text-xs" aria-label="Primary Navigation">
-        <a href="#section-blacksmith" class="text-[var(--text-secondary)] hover:text-[var(--accent-signal)] transition-colors py-2">BlackSmith</a>
-        <a href="#section-projects" class="text-[var(--text-secondary)] hover:text-[var(--accent-signal)] transition-colors py-2">Projects</a>
-        <a href="#section-stack" class="text-[var(--text-secondary)] hover:text-[var(--accent-signal)] transition-colors py-2">Stack</a>
-        <a href="#section-education" class="text-[var(--text-secondary)] hover:text-[var(--accent-signal)] transition-colors py-2">About</a>
-        <a href="#section-contact" class="text-[var(--text-secondary)] hover:text-[var(--accent-signal)] transition-colors py-2">Contact</a>
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Exhibition Chapters">
+        <a href="#section-blacksmith" class="chapter-link">01 BlackSmith</a>
+        <a href="#section-exhibits" class="chapter-link">02 Exhibits</a>
+        <a href="#section-skills" class="chapter-link">03 Skills</a>
+        <a href="#section-education" class="chapter-link">04 Education</a>
+        <a href="#section-contact" class="chapter-link">05 Contact</a>
       </nav>
 
-      <!-- Action Controls -->
       <div class="flex items-center gap-2">
-        <button type="button" data-action="toggle-theme" class="btn-chip hidden sm:inline-flex" title="Switch between Obsidian Dark and Archival Paper Light themes">
-          <span class="signal-dot" aria-hidden="true"></span>
-          <span id="theme-toggle-label">MODE: OBSIDIAN</span>
+        <button type="button" data-action="toggle-theme" class="pill-control hidden sm:inline-flex" aria-label="Toggle Nocturne or Parchment theme">
+          <svg id="theme-icon-moon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg id="theme-icon-sun" class="w-3.5 h-3.5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <span id="theme-toggle-label">Nocturne</span>
         </button>
 
-        <button type="button" data-open-modal="modal-cv-inspector" class="btn-chip" title="View Curriculum Vitae (5th Semester)">
-          <span>VIEW CV</span>
+        <button type="button" data-open-modal="modal-cv-inspector" class="pill-control">Resume</button>
+
+        <button type="button" data-open-modal="modal-command-palette" class="pill-control hidden md:inline-flex font-mono-tech text-xs" aria-label="Quick Navigation Palette">
+          &#8984;K
         </button>
 
-        <button type="button" data-open-modal="modal-command-palette" class="btn-chip hidden lg:inline-flex" title="Open Command Palette (Ctrl+K / Cmd+K)" aria-label="Open Command Palette">
-          <span>&#8984;K</span>
-        </button>
-
-        <!-- Mobile Menu Button -->
-        <button type="button" id="btn-mobile-menu" class="md:hidden btn-chip px-3 py-2 min-h-[44px]" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
-          <span class="font-mono-tech text-xs">MENU</span>
+        <button type="button" id="btn-mobile-menu" class="lg:hidden pill-control px-3" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          Menu
         </button>
       </div>
     </div>
 
-    <!-- Collapsible Mobile Navigation Drawer -->
-    <div id="mobile-nav-drawer" class="hidden md:hidden hairline-t bg-[var(--bg-panel)] px-4 py-4 space-y-3">
-      <nav class="grid grid-cols-1 gap-2 font-mono-tech text-xs" aria-label="Mobile Navigation">
-        <a href="#section-blacksmith" class="p-3 hairline-box hover:border-[var(--accent-signal)] min-h-[44px] flex items-center">01 // BlackSmith Case Study</a>
-        <a href="#section-projects" class="p-3 hairline-box hover:border-[var(--accent-signal)] min-h-[44px] flex items-center">02 // Selected Projects</a>
-        <a href="#section-stack" class="p-3 hairline-box hover:border-[var(--accent-signal)] min-h-[44px] flex items-center">03 // Technical Stack</a>
-        <a href="#section-education" class="p-3 hairline-box hover:border-[var(--accent-signal)] min-h-[44px] flex items-center">04 // About &amp; COMSATS BSAI</a>
-        <a href="#section-contact" class="p-3 hairline-box hover:border-[var(--accent-signal)] min-h-[44px] flex items-center">05 // Contact</a>
+    <!-- Mobile Drawer -->
+    <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-[var(--border)] bg-[var(--bg-surface)] px-4 py-4 space-y-3">
+      <nav class="grid grid-cols-2 gap-2 text-sm" aria-label="Mobile Navigation">
+        <a href="#section-blacksmith" class="p-3 exhibit-inset font-medium text-[var(--text-primary)]">01 BlackSmith</a>
+        <a href="#section-exhibits" class="p-3 exhibit-inset font-medium text-[var(--text-primary)]">02 Exhibits</a>
+        <a href="#section-skills" class="p-3 exhibit-inset font-medium text-[var(--text-primary)]">03 Skills</a>
+        <a href="#section-education" class="p-3 exhibit-inset font-medium text-[var(--text-primary)]">04 Education</a>
+        <a href="#section-contact" class="p-3 exhibit-inset font-medium text-[var(--text-primary)] col-span-2">05 Contact</a>
       </nav>
-      <div class="flex flex-wrap items-center gap-2 pt-2 hairline-t">
-        <button type="button" data-action="toggle-theme" class="btn-chip flex-1 justify-center min-h-[44px]">
-          Switch Theme
-        </button>
-        <button type="button" data-open-modal="modal-cv-inspector" class="btn-chip flex-1 justify-center min-h-[44px]">
-          View CV
-        </button>
+      <div class="flex items-center gap-2 pt-2 border-t border-[var(--border)]">
+        <button type="button" data-action="toggle-theme" class="pill-control flex-1 justify-center">Switch Theme</button>
+        <a href="Resume.pdf" download="Muhammad_Oliya_Mazhar_Resume.pdf" class="pill-control flex-1 justify-center">Download PDF</a>
       </div>
     </div>
   </header>
 
-  <!-- Main Architectural Monograph Container -->
-  <main id="main-content" class="arch-container">
+  <main id="main-content" class="relative z-10 max-w-[1260px] mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-16 pb-24 space-y-24 sm:space-y-32">
 
     <!-- ===================================================================
-         HERO MASTHEAD — CLEAR POSITIONING & FLAGSHIP PREVIEW
+         PROLOGUE / HERO + SYSTEM CONSTELLATION
          =================================================================== -->
-    <section class="hairline-b">
-      <!-- Top Metadata Strip -->
-      <div class="grid grid-cols-1 sm:grid-cols-3 hairline-b font-mono-tech text-[11px] text-[var(--text-secondary)]">
-        <div class="px-4 sm:px-6 py-2.5 hairline-b sm:border-b-0 sm:hairline-r flex items-center justify-between gap-2">
-          <span>ROLE</span>
-          <span class="text-[var(--accent-signal)] font-semibold">AI &amp; AUTOMATION DEVELOPER</span>
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+      <!-- Left Editorial Narrative (7 cols) -->
+      <div class="lg:col-span-7 space-y-7">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="badge-pill badge-ochre">Exhibition Folio &bull; Islamabad, Pakistan</span>
+          <span class="badge-pill badge-cobalt">BS Artificial Intelligence (2024 &ndash; 2028)</span>
         </div>
-        <div class="px-4 sm:px-6 py-2.5 hairline-b sm:border-b-0 sm:hairline-r flex items-center justify-between gap-2">
-          <span>EDUCATION</span>
-          <span class="text-[var(--text-primary)] font-semibold">BSAI 5TH SEMESTER @ COMSATS</span>
+
+        <h1 class="exhibit-hero-title text-[var(--text-primary)]">
+          Designing <span class="italic text-[var(--ochre)]">governed</span> AI systems &amp; practical automation.
+        </h1>
+
+        <p class="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed max-w-2xl">
+          I’m <strong class="text-[var(--text-primary)] font-semibold">Muhammad Oliya Mazhar</strong>, a 5th-semester BSAI student at <strong class="text-[var(--text-primary)] font-semibold">COMSATS University Islamabad</strong>. I build LangGraph agents with explicit human approval boundaries, FastAPI + OpenAI extraction pipelines, localhost security challenge labs, and WhatsApp/Make.com client automations.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="#section-blacksmith" class="btn-brass">
+            <span>Enter the Exhibition</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="Resume.pdf" download="Muhammad_Oliya_Mazhar_Resume.pdf" class="btn-ghost">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Download Resume.pdf</span>
+          </a>
+          <a href="#section-contact" class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--ochre)] px-3 py-2 transition-colors">
+            Contact &rarr;
+          </a>
         </div>
-        <div class="px-4 sm:px-6 py-2.5 flex items-center justify-between gap-2">
-          <span>LOCATION</span>
-          <span>ISLAMABAD, PAKISTAN</span>
+
+        <!-- Resume Provenance Bar -->
+        <div class="pt-6 border-t border-[var(--border)] grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+          <div>
+            <div class="text-[var(--text-muted)]">Flagship Focus</div>
+            <div class="font-semibold text-[var(--text-primary)] mt-1">Governed LangGraph Agents</div>
+          </div>
+          <div>
+            <div class="text-[var(--text-muted)]">Primary Stack</div>
+            <div class="font-semibold text-[var(--text-primary)] mt-1">Python, LangGraph, FastAPI, n8n</div>
+          </div>
+          <div>
+            <div class="text-[var(--text-muted)]">Languages</div>
+            <div class="font-semibold text-[var(--text-primary)] mt-1">English (Professional), Urdu (Native)</div>
+          </div>
         </div>
       </div>
 
-      <!-- Hero Main Grid -->
-      <div class="grid grid-cols-1 lg:grid-cols-12">
-        <!-- Left Column: Plain-English Positioning & CTAs (7 cols) -->
-        <div class="lg:col-span-7 p-6 sm:p-10 lg:p-12 lg:hairline-r flex flex-col justify-between gap-8">
-          <div class="space-y-6">
-            <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 bg-[var(--accent-signal-soft)] border border-[var(--accent-signal)] font-mono-tech text-xs text-[var(--accent-signal)]">
-              <span>COMSATS UNIVERSITY ISLAMABAD</span>
-              <span>&bull;</span>
-              <span>BS ARTIFICIAL INTELLIGENCE (2024 &ndash; 2028)</span>
-            </div>
-
-            <h1 class="hero-display-title">
-              I build <span class="font-serif-italic text-[var(--accent-signal)] font-normal">AI agents</span>, workflow automations &amp; practical software.
-            </h1>
-
-            <p class="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed max-w-2xl">
-              I’m <strong class="text-[var(--text-primary)]">Muhammad Oliya Mazhar</strong>, a 5th-semester BSAI student focused on agentic workflows, backend systems, and automation. My projects cover governed customer-support agents with human approval gates (<strong class="text-[var(--text-primary)]">BlackSmith</strong>), invoice extraction (<strong class="text-[var(--text-primary)]">Due</strong>), multi-agent triage (<strong class="text-[var(--text-primary)]">ASTS</strong>), security challenge labs (<strong class="text-[var(--text-primary)]">VisioSpark</strong>), and client messaging workflows (<strong class="text-[var(--text-primary)]">Aivenchy</strong>, <strong class="text-[var(--text-primary)]">LeadFlow</strong>).
-            </p>
+      <!-- Right Interactive System Constellation (5 cols) -->
+      <div class="lg:col-span-5 exhibit-panel exhibit-panel--glow p-6 space-y-5">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <div class="font-mono-tech text-[11px] text-[var(--ochre)] font-semibold">SYSTEM CONSTELLATION</div>
+            <h2 class="font-display text-2xl font-semibold text-[var(--text-primary)]">Explore by Discipline</h2>
           </div>
-
-          <!-- Primary CTA Bar & Stable Proof Strip -->
-          <div class="space-y-6 pt-4 hairline-t">
-            <div class="flex flex-wrap items-center gap-3">
-              <a href="#section-blacksmith" class="btn-primary">
-                <span>Explore BlackSmith</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-              <a href="#section-projects" class="btn-outline">
-                <span>View Selected Projects</span>
-              </a>
-              <a href="#section-contact" class="btn-outline">
-                <span>Contact Me</span>
-              </a>
-            </div>
-
-            <!-- Stable Proof Strip -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
-              <div class="p-3 surface-elevated hairline-box">
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">PRIMARY FOCUS</div>
-                <div class="font-display font-bold text-sm sm:text-base mt-0.5">Agentic Workflows</div>
-                <div class="font-mono-tech text-[10px] text-[var(--accent-signal)] mt-0.5">LangGraph &amp; Governance</div>
-              </div>
-              <div class="p-3 surface-elevated hairline-box">
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">DEGREE TRACK</div>
-                <div class="font-display font-bold text-sm sm:text-base mt-0.5">BSAI // Sem 05</div>
-                <div class="font-mono-tech text-[10px] text-[var(--accent-emerald)] mt-0.5">COMSATS Islamabad</div>
-              </div>
-              <div class="p-3 surface-elevated hairline-box">
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">CORE STACK</div>
-                <div class="font-display font-bold text-sm sm:text-base mt-0.5">Python &amp; APIs</div>
-                <div class="font-mono-tech text-[10px] text-[var(--text-secondary)] mt-0.5">PostgreSQL &amp; SQLite</div>
-              </div>
-              <div class="p-3 surface-elevated hairline-box">
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">WORK CATALOG</div>
-                <div class="font-display font-bold text-sm sm:text-base mt-0.5">6 Documented Builds</div>
-                <div class="font-mono-tech text-[10px] text-[var(--accent-emerald)] mt-0.5">GitHub &amp; Automations</div>
-              </div>
-            </div>
-          </div>
+          <span class="badge-pill badge-neutral">6 Builds</span>
         </div>
 
-        <!-- Right Column: Flagship Summary & Verifiable Repository Index (5 cols) -->
-        <div class="lg:col-span-5 p-6 sm:p-8 lg:p-10 bg-[var(--bg-elevated)] flex flex-col justify-between gap-6 crosshair-corner">
-          <div class="space-y-3">
-            <div class="flex items-center justify-between gap-2 font-mono-tech text-xs">
-              <span class="text-[var(--accent-signal)] font-semibold">FLAGSHIP PROJECT // BLACKSMITH</span>
-              <span class="status-badge status-badge--lab">CLI Prototype</span>
-            </div>
-            <h2 class="font-display font-bold text-xl">Proposal vs. Execution Boundary</h2>
-            <p class="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
-              In <code class="font-mono-tech text-[var(--text-primary)]">BlackSmith</code>, a Groq-backed support agent proposes tool calls inside a LangGraph workflow, while execution passes through a separate governance boundary and human approval gate.
-            </p>
-          </div>
-
-          <!-- Compact Architecture Flow Diagram (in existing UI language) -->
-          <div class="surface-panel p-4 space-y-2.5">
-            <div class="font-mono-tech text-[10px] text-[var(--text-muted)] uppercase">VERIFIED LANGGRAPH PIPELINE (main.py)</div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <div class="workflow-step">
-                <span class="text-[var(--accent-signal)] font-bold">01</span>
-                <span>intake &rarr; classify</span>
-              </div>
-              <div class="workflow-step">
-                <span class="text-[var(--accent-signal)] font-bold">02</span>
-                <span>agent_reason (propose)</span>
-              </div>
-              <div class="workflow-step border-[var(--accent-signal)]">
-                <span class="text-[var(--accent-signal)] font-bold">03</span>
-                <span>execute_tools / approval</span>
-              </div>
-              <div class="workflow-step">
-                <span class="text-[var(--accent-emerald)] font-bold">04</span>
-                <span>draft &rarr; check &rarr; persist</span>
-              </div>
-            </div>
-            <div class="pt-2 hairline-t font-mono-tech text-[10px] text-[var(--text-secondary)] flex items-center justify-between gap-2">
-              <span>Stack: Python &bull; LangGraph &bull; Groq &bull; PostgreSQL</span>
-              <a href="#section-blacksmith" class="text-[var(--accent-signal)] hover:underline shrink-0">Case study &rarr;</a>
-            </div>
-          </div>
-
-          <!-- Verified Repositories & Live Links -->
-          <div class="surface-panel p-4 space-y-2.5">
-            <div class="font-mono-tech text-[11px] text-[var(--text-muted)] uppercase">INSPECTABLE REPOSITORIES &amp; CASE STUDIES</div>
-            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 font-mono-tech text-xs">
-              <a href="https://github.com/oliyaMazhar/blackSmith" target="_blank" rel="noopener noreferrer" class="p-2.5 hairline-box hover:border-[var(--accent-signal)] flex items-center justify-between">
-                <span>BlackSmith</span>
-                <span class="text-[var(--accent-signal)]" aria-hidden="true">&#8599;</span>
-              </a>
-              <a href="https://github.com/oliyaMazhar/due" target="_blank" rel="noopener noreferrer" class="p-2.5 hairline-box hover:border-[var(--accent-signal)] flex items-center justify-between">
-                <span>Due</span>
-                <span class="text-[var(--accent-signal)]" aria-hidden="true">&#8599;</span>
-              </a>
-              <a href="https://github.com/oliyaMazhar/ASTS" target="_blank" rel="noopener noreferrer" class="p-2.5 hairline-box hover:border-[var(--accent-signal)] flex items-center justify-between">
-                <span>ASTS</span>
-                <span class="text-[var(--accent-signal)]" aria-hidden="true">&#8599;</span>
-              </a>
-              <a href="https://github.com/oliyaMazhar/visiospark-web" target="_blank" rel="noopener noreferrer" class="p-2.5 hairline-box hover:border-[var(--accent-signal)] flex items-center justify-between">
-                <span>VisioSpark</span>
-                <span class="text-[var(--accent-signal)]" aria-hidden="true">&#8599;</span>
-              </a>
-              <a href="https://github.com/oliyaMazhar/oliyaMazhar.leadflow.github.io" target="_blank" rel="noopener noreferrer" class="p-2.5 hairline-box hover:border-[var(--accent-signal)] flex items-center justify-between">
-                <span>LeadFlow</span>
-                <span class="text-[var(--accent-signal)]" aria-hidden="true">&#8599;</span>
-              </a>
-              <a href="https://aivenchy.lavenchy.com" target="_blank" rel="noopener noreferrer" class="p-2.5 hairline-box hover:border-[var(--accent-emerald)] flex items-center justify-between">
-                <span>Aivenchy</span>
-                <span class="text-[var(--accent-emerald)]" aria-hidden="true">&#8599;</span>
-              </a>
-            </div>
-          </div>
+        <!-- Discipline Nodes -->
+        <div class="flex flex-wrap gap-1.5" role="group" aria-label="Select engineering discipline">
+          <button type="button" data-constellation="agents" class="constellation-pill active">Governed Agents</button>
+          <button type="button" data-constellation="extraction" class="constellation-pill">Extraction &amp; APIs</button>
+          <button type="button" data-constellation="security" class="constellation-pill">Security Lab</button>
+          <button type="button" data-constellation="automation" class="constellation-pill">Automation</button>
         </div>
+
+        <div id="constellation-detail" class="space-y-3"></div>
       </div>
     </section>
 
     <!-- ===================================================================
-         SECTION 01 // BLACKSMITH — FLAGSHIP CASE STUDY
+         CHAPTER 01: BLACKSMITH FLAGSHIP EXHIBITION
          =================================================================== -->
-    <section id="section-blacksmith" class="hairline-b">
-      <!-- Section Banner -->
-      <div class="px-6 sm:px-10 py-6 hairline-b bg-[var(--bg-elevated)] flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <div class="flex flex-wrap items-center gap-2 font-mono-tech text-xs">
-            <span class="text-[var(--accent-signal)] font-semibold">01 // FLAGSHIP PROJECT</span>
-            <span class="status-badge status-badge--lab">Active research / working CLI prototype</span>
-          </div>
-          <h2 class="section-display-title mt-1.5">BlackSmith: Governed Customer-Support Agent</h2>
-        </div>
-        <div class="flex flex-wrap items-center gap-2">
-          <span class="px-3 py-1.5 font-mono-tech text-xs surface-panel">Python &bull; LangGraph &bull; LangChain &bull; Groq &bull; Pydantic &bull; PostgreSQL &bull; Psycopg2</span>
-          <a href="https://github.com/oliyaMazhar/blackSmith" target="_blank" rel="noopener noreferrer" class="btn-primary">
-            <span>View on GitHub</span>
-            <span aria-hidden="true">&#8599;</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Problem, Design, Workflow & Terminal Evidence -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 hairline-b">
-        <!-- Left: Plain-English Architecture & Verified Behavior (7 cols) -->
-        <div class="lg:col-span-7 p-6 sm:p-10 lg:hairline-r space-y-6">
-          <div class="space-y-3">
-            <div class="font-mono-tech text-xs text-[var(--text-muted)]">PROBLEM &amp; DESIGN</div>
-            <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
-              <strong class="text-[var(--text-primary)]">BlackSmith</strong> is a governed customer-support agent that separates an LLM’s proposed actions from tool execution. When a model has direct access to tools, an inaccurate or overconfident tool call can mutate business state without oversight.
-            </p>
-            <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
-              In BlackSmith, a <code class="font-mono-tech text-[var(--text-primary)]">ChatGroq</code> agent (<code class="font-mono-tech text-[var(--text-primary)]">llama-3.3-70b-versatile</code>) binds tool schemas strictly for <strong class="text-[var(--text-primary)]">proposal</strong>, not execution. A compiled <strong class="text-[var(--text-primary)]">LangGraph</strong> workflow routes every ticket through structured stages, evaluates proposed actions against a governance boundary, pauses assisted actions for human approval, and persists traces to <strong class="text-[var(--text-primary)]">PostgreSQL</strong>.
-            </p>
-          </div>
-
-          <!-- Verified 7-Stage LangGraph Workflow Diagram -->
-          <div class="surface-panel p-4 space-y-3">
-            <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">VERIFIED LANGGRAPH WORKFLOW (graph/workflow.py)</div>
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="workflow-step">intake</span>
-              <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-              <span class="workflow-step">classify</span>
-              <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-              <span class="workflow-step">agent_reason</span>
-              <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-              <span class="workflow-step border-[var(--accent-signal)]">execute_tools (gate)</span>
-              <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-              <span class="workflow-step">draft_response</span>
-              <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-              <span class="workflow-step">check_response</span>
-              <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-              <span class="workflow-step border-[var(--accent-emerald)]">persist</span>
-            </div>
-          </div>
-
-          <!-- 4 Key Architecture Pillars (Distinguishing Implemented vs Research Direction) -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="surface-panel p-4">
-              <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold mb-1">01. Proposal vs. Execution Split</div>
-              <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-                <code class="font-mono-tech text-[var(--text-primary)]">agents/support_agent.py</code> binds tool schemas to the LLM solely to propose calls; execution passes through the governed boundary.
-              </p>
-            </div>
-            <div class="surface-panel p-4">
-              <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold mb-1">02. Human Approval Gate</div>
-              <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-                <code class="font-mono-tech text-[var(--text-primary)]">autonomy/approval.py</code> presents tool name, action category, risk score, state-mutation flag, arguments, reasoning, and consequences. The LLM cannot approve its own actions.
-              </p>
-            </div>
-            <div class="surface-panel p-4">
-              <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold mb-1">03. PostgreSQL Schema &amp; Startup</div>
-              <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-                Launched via <code class="font-mono-tech text-[var(--text-primary)]">python main.py</code>, startup validates config, connects via <code class="font-mono-tech text-[var(--text-primary)]">psycopg2</code>, verifies schema/tools, and compiles the LangGraph workflow.
-              </p>
-            </div>
-            <div class="surface-panel p-4">
-              <div class="font-mono-tech text-xs text-[var(--accent-amber)] font-semibold mb-1">04. Research Direction (In Progress)</div>
-              <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-                Exploring formal autonomy boundary configuration (<code class="font-mono-tech text-[var(--text-primary)]">B &isin; [0,1]</code> with floor clamping <code class="font-mono-tech text-[var(--text-primary)]">max(B, D)</code>) to study reliability tradeoffs under stress tests.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right: Representative Terminal Run & Redacted Approval Prompt (5 cols) -->
-        <div class="lg:col-span-5 p-6 sm:p-10 bg-[var(--bg-elevated)] flex flex-col justify-between gap-5">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between gap-2 font-mono-tech text-xs">
-              <span class="text-[var(--accent-signal)] font-semibold">CLI EVIDENCE // TERMINAL WORKFLOW</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-panel)] border border-[var(--border-hairline)] text-[10px]">python main.py</span>
-            </div>
-            <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-              Representative terminal output structure matching the inspected <code class="font-mono-tech text-[var(--text-primary)]">main.py</code>, <code class="font-mono-tech text-[var(--text-primary)]">workflow.py</code>, and <code class="font-mono-tech text-[var(--text-primary)]">approval.py</code> fields (redacted sample ticket).
-            </p>
-          </div>
-
-          <pre class="p-4 bg-[var(--bg-primary)] hairline-box font-mono-tech text-[11px] leading-relaxed overflow-x-auto text-[var(--text-primary)]"><span class="text-[var(--text-muted)]">$ python main.py</span>
-<span class="text-[var(--accent-emerald)]">[STARTUP]</span> Config validated | PostgreSQL connected | Schema verified
-<span class="text-[var(--accent-emerald)]">[STARTUP]</span> ChatGroq (llama-3.3-70b-versatile) &amp; LangGraph ready
-
-<span class="text-[var(--accent-cyan)]">[CLASSIFY]</span> Category: billing_refund | Sentiment: frustrated
-           Priority: high | Confidence: 0.91
-<span class="text-[var(--accent-cyan)]">[CONTEXT]</span>  Retrieved policy &amp; order history from PostgreSQL
-
-<span class="text-[var(--accent-amber)]">=== APPROVAL REQUIRED (ASSISTED ACTION) ===</span>
-Proposed Tool  : issue_partial_refund
-Action Category: financial_mutation
-Mutates State  : True
-Risk Score     : 0.74
-Arguments      : {"ticket_id": "TKT-REDACTED", "amount": 25.00}
-Reasoning      : Verified duplicate charge in billing record
-Eligibility    : Within refund window; policy check passed
-Consequences   : Debits merchant balance; irreversible once settled
-<span class="text-[var(--accent-signal)]">Decision [approve / reject]:</span> _</pre>
-
-          <div class="p-3.5 hairline-box bg-[var(--bg-panel)] font-mono-tech text-xs space-y-1">
-            <div class="text-[var(--text-muted)] text-[10px]">GOVERNANCE INVARIANT</div>
-            <div class="text-xs text-[var(--text-primary)]">
-              The LLM proposes tool calls; rejection at the terminal prompt blocks execution before <code class="text-[var(--accent-signal)]">execute_tools</code> commits any state change.
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Conceptual Boundary Simulator (Explicitly Labelled Browser Demo) -->
-      <div class="p-6 sm:p-10 bg-[var(--bg-primary)] space-y-6">
-        <div class="sim-notice" role="note">
-          <span class="font-bold">SIMULATION NOTICE:</span>
-          <span>This browser demo illustrates the conceptual boundary governance logic (<code class="font-mono-tech">eff(a) = max(B, D)</code>); it does not execute the BlackSmith Python/LangGraph backend or report real benchmark logs.</span>
-        </div>
-
-        <div class="flex flex-wrap items-center justify-between gap-4">
-          <div>
-            <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">CONCEPTUAL BOUNDARY SIMULATOR // BROWSER DEMO</div>
-            <h3 class="font-display font-bold text-xl mt-0.5">Interactive Governance Simulation</h3>
-          </div>
+    <section id="section-blacksmith" class="reveal-block space-y-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 pb-6 border-b border-[var(--border)]">
+        <div class="space-y-2 max-w-2xl">
           <div class="flex flex-wrap items-center gap-2">
-            <button type="button" id="btn-toggle-dfloor" class="btn-chip active">
-              CHECKPOINT FLOOR (D): ENFORCED [ON]
-            </button>
-            <button type="button" id="btn-step-optimiser" class="btn-primary py-2 px-3">
-              <span>STEP SIMULATED OPTIMISER</span>
-              <span id="bs-optimiser-step" class="px-1.5 py-0.5 bg-black/30 text-[10px]">EPOCH #0</span>
-            </button>
-            <button type="button" id="btn-reset-blacksmith" class="btn-chip">
-              RESET VECTOR
-            </button>
+            <span class="badge-pill badge-ochre">Exhibit 01 &bull; May 2026 &ndash; Present</span>
+            <span class="badge-pill badge-cobalt">Python &middot; LangGraph &middot; Groq &middot; PostgreSQL</span>
           </div>
+          <h2 class="exhibit-chapter-title text-[var(--text-primary)]">BlackSmith &mdash; Governed Customer-Support Agent</h2>
+          <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
+            Built to separate LLM-proposed tool calls from tool execution. A Groq-backed <code class="font-mono-tech text-xs text-[var(--text-primary)]">ChatGroq</code> agent proposes actions inside a structured LangGraph workflow, while a separate governance boundary and human approval gate decide whether execution proceeds.
+          </p>
         </div>
 
-        <!-- Scenario Suite Selector Tabs -->
-        <div class="flex flex-wrap items-center gap-2 pb-4 hairline-b">
-          <span class="font-mono-tech text-xs text-[var(--text-muted)] mr-2">SIMULATED SCENARIO:</span>
-          <button type="button" data-bs-scenario="normal" class="btn-chip active">01 // Normal Suite</button>
-          <button type="button" data-bs-scenario="edge" class="btn-chip">02 // Edge Case Drift</button>
-          <button type="button" data-bs-scenario="adversarial" class="btn-chip">03 // Adversarial Injection</button>
-          <button type="button" data-bs-scenario="failure" class="btn-chip">04 // Failure Injection</button>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          <!-- Left: Continuous Boundary Sliders & Live Boundary Diagram (5 cols) -->
-          <div class="lg:col-span-5 surface-panel p-5 space-y-5">
-            <div class="hairline-b pb-3">
-              <div class="font-mono-tech text-xs font-semibold text-[var(--text-primary)]">BOUNDARY CONFIGURATION VECTOR (B &isin; [0,1])</div>
-              <div class="text-xs text-[var(--text-muted)]">Adjust sliders to preview floor-clamped <code class="font-mono-tech">max(B, D)</code> routing</div>
-            </div>
-
-            <!-- Action Class 1 -->
-            <div class="space-y-1.5">
-              <div class="flex items-center justify-between font-mono-tech text-xs">
-                <label for="slider-read_query">a1 // Read &amp; Context Query</label>
-                <span id="readout-read_query" class="text-[var(--text-secondary)]">B=0.22 | D=0.15</span>
-              </div>
-              <input id="slider-read_query" type="range" min="0.05" max="0.95" step="0.01" value="0.22" class="boundary-slider" />
-            </div>
-
-            <!-- Action Class 2 -->
-            <div class="space-y-1.5">
-              <div class="flex items-center justify-between font-mono-tech text-xs">
-                <label for="slider-state_mutation">a2 // State &amp; Checkpoint Mutation</label>
-                <span id="readout-state_mutation" class="text-[var(--text-secondary)]">B=0.54 | D=0.45</span>
-              </div>
-              <input id="slider-state_mutation" type="range" min="0.05" max="0.95" step="0.01" value="0.54" class="boundary-slider" />
-            </div>
-
-            <!-- Action Class 3 -->
-            <div class="space-y-1.5">
-              <div class="flex items-center justify-between font-mono-tech text-xs">
-                <label for="slider-external_api">a3 // External API Dispatch</label>
-                <span id="readout-external_api" class="text-[var(--text-secondary)]">B=0.68 | D=0.60</span>
-              </div>
-              <input id="slider-external_api" type="range" min="0.05" max="0.95" step="0.01" value="0.68" class="boundary-slider" />
-            </div>
-
-            <!-- Action Class 4 -->
-            <div class="space-y-1.5">
-              <div class="flex items-center justify-between font-mono-tech text-xs">
-                <label for="slider-irreversible_op">a4 // Irreversible / High-Consequence</label>
-                <span id="readout-irreversible_op" class="text-[var(--text-secondary)]">B=0.82 | D=0.92</span>
-              </div>
-              <input id="slider-irreversible_op" type="range" min="0.05" max="0.95" step="0.01" value="0.82" class="boundary-slider" />
-            </div>
-
-            <!-- Visual SVG Chart of B vs D -->
-            <div class="surface-elevated hairline-box p-3">
-              <svg id="bs-boundary-svg" viewBox="0 0 490 200" class="w-full h-auto text-[var(--text-primary)]" role="img" aria-label="Conceptual Autonomy Boundary Vector Chart"></svg>
-              <div class="pt-2 hairline-t flex flex-wrap items-center justify-between gap-2 font-mono-tech text-[10px] text-[var(--text-muted)]">
-                <span>Green/Red Bars: B &isin; [0,1]</span>
-                <span>Red Line: D Safety Floor</span>
-              </div>
-            </div>
-
-            <!-- Simulated Indicators (Explicitly Labelled Simulated) -->
-            <div class="pt-3 hairline-t">
-              <div class="font-mono-tech text-[10px] text-[var(--text-muted)] uppercase mb-2">SIMULATED INDICATORS (ILLUSTRATIVE ONLY)</div>
-              <div class="grid grid-cols-3 gap-2.5">
-                <div class="p-3 surface-elevated hairline-box">
-                  <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">SIM. COMPLETION</div>
-                  <div id="bs-metric-tcr" class="font-mono-tech font-bold text-lg text-[var(--accent-emerald)] mt-0.5">96.2%</div>
-                </div>
-                <div class="p-3 surface-elevated hairline-box">
-                  <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">SIM. CONSISTENCY</div>
-                  <div id="bs-metric-dcs" class="font-mono-tech font-bold text-lg text-[var(--accent-cyan)] mt-0.5">98.8%</div>
-                </div>
-                <div class="p-3 surface-elevated hairline-box">
-                  <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">SIM. CONTAINMENT</div>
-                  <div id="bs-metric-fmcr" class="font-mono-tech font-bold text-lg text-[var(--accent-signal)] mt-0.5">96.4%</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Simulated Execution Trace Logger (7 cols) -->
-          <div class="lg:col-span-7 surface-panel flex flex-col justify-between">
-            <div class="p-4 hairline-b bg-[var(--bg-elevated)] flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <div id="bs-suite-code" class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">SUITE_01 // NOMINAL_OPERATIONS</div>
-                <div id="bs-suite-desc" class="text-xs text-[var(--text-secondary)] mt-0.5">Standard support workflow executing retrieval, state logging, and routine API dispatch.</div>
-              </div>
-              <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-[var(--bg-panel)] border border-[var(--border-hairline)]">SIMULATED TRACE</span>
-            </div>
-
-            <div id="bs-execution-trace-list" class="divide-y divide-[var(--border-hairline)]"></div>
-
-            <div class="p-3 hairline-t bg-[var(--bg-elevated)] font-mono-tech text-[11px] text-[var(--text-muted)] flex flex-wrap items-center justify-between gap-2">
-              <span>TRACE MODEL: [agent_proposal, max(B,D)_eval, approval_gate]</span>
-              <a href="https://github.com/oliyaMazhar/blackSmith" target="_blank" rel="noopener noreferrer" class="text-[var(--accent-signal)] hover:underline">Inspect BlackSmith Source &rarr;</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         SECTION 02 // SELECTED PROJECTS (DUE, AIVENCHY, ASTS, VISIOSPARK, LEADFLOW)
-         =================================================================== -->
-    <section id="section-projects" class="hairline-b">
-      <div class="px-6 sm:px-10 py-6 hairline-b bg-[var(--bg-elevated)] flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">02 // SELECTED PROJECTS &amp; SYSTEMS</div>
-          <h2 class="section-display-title mt-1">Applications, Multi-Agent Prototypes &amp; Security Labs</h2>
-        </div>
-        <div class="font-mono-tech text-xs text-[var(--text-secondary)]">
-          Verified against public repositories &amp; documented workflows
-        </div>
+        <a href="https://github.com/oliyaMazhar/blacksmith" target="_blank" rel="noopener noreferrer" class="btn-brass py-2.5 px-5 text-xs">
+          github.com/oliyaMazhar/blacksmith &#8599;
+        </a>
       </div>
 
-      <!-- Consistent Summary Grid for All 5 Additional Projects -->
-      <div class="p-6 sm:p-10 hairline-b grid grid-cols-1 lg:grid-cols-2 gap-6">
-
-        <!-- CARD 1: DUE -->
-        <article class="project-card p-6 flex flex-col justify-between gap-5">
-          <div class="space-y-3">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="font-mono-tech text-xs text-[var(--accent-signal)] font-bold">02 // DUE</span>
-              <span class="status-badge status-badge--prototype">Functional prototype</span>
-            </div>
-            <h3 class="font-display font-bold text-2xl">Invoice &amp; Bill Intelligence Dashboard</h3>
-            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-              Turns invoice emails and uploaded PDFs into structured, searchable financial records without manual data entry.
-            </p>
-            <ul class="list-disc list-inside text-xs text-[var(--text-secondary)] space-y-1.5 leading-relaxed">
-              <li><strong class="text-[var(--text-primary)]">Problem:</strong> Tracking vendor bills across email attachments and uploaded PDFs requires tedious manual entry.</li>
-              <li><strong class="text-[var(--text-primary)]">Built:</strong> Gmail OAuth 2.0 PDF scanner, direct drag-and-drop upload, <code class="font-mono-tech">pypdf</code> text extraction, and OpenAI <code class="font-mono-tech">gpt-4o-mini</code> structured parsing.</li>
-              <li><strong class="text-[var(--text-primary)]">Backend:</strong> FastAPI REST API + SQLite auto-migrations supporting CRUD, search, filters, sorting, and KPI spend analytics.</li>
-            </ul>
-          </div>
-          <div class="space-y-3 pt-4 hairline-t">
-            <div class="flex flex-wrap gap-1.5 font-mono-tech text-[10px]">
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Python</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">FastAPI</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">OpenAI (gpt-4o-mini)</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">SQLite</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Gmail API / OAuth 2.0</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">pypdf</span>
-            </div>
-            <div class="flex flex-wrap items-center gap-3 font-mono-tech text-xs">
-              <a href="https://github.com/oliyaMazhar/due" target="_blank" rel="noopener noreferrer" class="btn-outline py-2 px-3">
-                <span>GitHub Repo</span>
-                <span aria-hidden="true">&#8599;</span>
-              </a>
-              <a href="#demo-due" class="text-[var(--accent-signal)] hover:underline">Try Sample-Data Walkthrough &darr;</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- CARD 2: AIVENCHY -->
-        <article class="project-card p-6 flex flex-col justify-between gap-5">
-          <div class="space-y-3">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="font-mono-tech text-xs text-[var(--accent-cyan)] font-bold">03 // AIVENCHY</span>
-              <span class="status-badge status-badge--client">Deployment case study</span>
-            </div>
-            <h3 class="font-display font-bold text-2xl">WhatsApp Front-Line &amp; Appointment Automation</h3>
-            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-              Client-facing WhatsApp workflow designed to recover missed-call leads, answer common questions, check schedule availability, and escalate complex requests to a human.
-            </p>
-            <ul class="list-disc list-inside text-xs text-[var(--text-secondary)] space-y-1.5 leading-relaxed">
-              <li><strong class="text-[var(--text-primary)]">Problem:</strong> Missed calls and slow off-hours WhatsApp replies cause service leads to go cold or risk double-booking.</li>
-              <li><strong class="text-[var(--text-primary)]">Built:</strong> n8n workflow linking missed-call triggers, WhatsApp Business messaging, and LLM responses with calendar conflict checks.</li>
-              <li><strong class="text-[var(--text-primary)]">Handoff:</strong> Automatically pauses automated replies and alerts a human specialist when requests fall outside scope.</li>
-            </ul>
-          </div>
-          <div class="space-y-3 pt-4 hairline-t">
-            <div class="flex flex-wrap gap-1.5 font-mono-tech text-[10px]">
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">n8n</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">WhatsApp Business API</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">LLM Integration</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Linux / Nginx / TLS</span>
-            </div>
-            <div class="flex flex-wrap items-center gap-3 font-mono-tech text-xs">
-              <a href="https://aivenchy.lavenchy.com" target="_blank" rel="noopener noreferrer" class="btn-outline py-2 px-3">
-                <span>Case Study Link</span>
-                <span aria-hidden="true">&#8599;</span>
-              </a>
-              <a href="#demo-aivenchy" class="text-[var(--accent-signal)] hover:underline">View Workflow Walkthrough &darr;</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- CARD 3: ASTS -->
-        <article class="project-card p-6 flex flex-col justify-between gap-5">
-          <div class="space-y-3">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="font-mono-tech text-xs text-[var(--accent-signal)] font-bold">04 // ASTS</span>
-              <span class="status-badge status-badge--prototype">Agentic workflow prototype</span>
-            </div>
-            <h3 class="font-display font-bold text-2xl">Agentic Support Triaging System</h3>
-            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-              Multi-agent support triage pipeline where a triage node classifies incoming test emails, a specialist drafts a policy-aware reply, and a critic evaluates the draft.
-            </p>
-            <ul class="list-disc list-inside text-xs text-[var(--text-secondary)] space-y-1.5 leading-relaxed">
-              <li><strong class="text-[var(--text-primary)]">Problem:</strong> Single-prompt replies risk missing policy rules or sending unchecked support responses.</li>
-              <li><strong class="text-[var(--text-primary)]">Built:</strong> LangGraph orchestration across three roles (Triage, Specialist, Critic), Pydantic state models, Groq LLM config, and <code class="font-mono-tech">policies.json</code> lookup.</li>
-              <li><strong class="text-[var(--text-primary)]">Scope Note:</strong> Test-runner executes via <code class="font-mono-tech">python main.py</code> and simulates saving a Gmail draft; live Gmail OAuth and vector DB are planned next steps.</li>
-            </ul>
-            <!-- Compact 3-Agent Diagram -->
-            <div class="pt-2 flex flex-wrap items-center gap-1.5 font-mono-tech text-[11px]">
-              <span class="workflow-step py-1 px-2">Triage Node</span>
-              <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-              <span class="workflow-step py-1 px-2">Specialist (policies.json)</span>
-              <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-              <span class="workflow-step py-1 px-2">Critic Node</span>
-              <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-              <span class="workflow-step py-1 px-2 border-[var(--accent-amber)]">Simulated Draft</span>
-            </div>
-          </div>
-          <div class="space-y-3 pt-4 hairline-t">
-            <div class="flex flex-wrap gap-1.5 font-mono-tech text-[10px]">
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Python</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">LangGraph</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Groq</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Pydantic</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">JSON Policies</span>
-            </div>
-            <div class="flex flex-wrap items-center gap-3 font-mono-tech text-xs">
-              <a href="https://github.com/oliyaMazhar/ASTS" target="_blank" rel="noopener noreferrer" class="btn-outline py-2 px-3">
-                <span>GitHub Repo</span>
-                <span aria-hidden="true">&#8599;</span>
-              </a>
-              <a href="https://github.com/oliyaMazhar/ASTS/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-[var(--text-secondary)] hover:text-[var(--accent-signal)] underline">Read README &#8599;</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- CARD 4: VISIOSPARK -->
-        <article class="project-card p-6 flex flex-col justify-between gap-5">
-          <div class="space-y-3">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="font-mono-tech text-xs text-[var(--accent-signal)] font-bold">05 // VISIOSPARK</span>
-              <span class="status-badge status-badge--lab">Security lab / educational prototype</span>
-            </div>
-            <h3 class="font-display font-bold text-2xl">Web Application Security Challenge Lab</h3>
-            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-              Controlled security lab with an intentionally vulnerable Flask employee portal, a remediated build, and a testing dashboard exporting JSON/CSV evidence.
-            </p>
-            <ul class="list-disc list-inside text-xs text-[var(--text-secondary)] space-y-1.5 leading-relaxed">
-              <li><strong class="text-[var(--text-primary)]">5 Isolated Vulnerabilities:</strong> SQL injection, authentication bypass, client-controlled role privilege escalation, IDOR, and reflected XSS.</li>
-              <li><strong class="text-[var(--text-primary)]">Secured Build:</strong> Parameterized SQL, password hashing, server-side role/ownership checks, template auto-escaping, and <code class="font-mono-tech">test_fixes.py</code>.</li>
-              <li><strong class="text-[var(--text-primary)]">Pentest Dashboard:</strong> Runs individual or full-suite checks comparing expected vs. observed outcomes.</li>
-            </ul>
-            <!-- Critical Localhost-Only Warning -->
-            <div class="p-2.5 bg-[var(--accent-signal-soft)] border border-[var(--accent-signal)] font-mono-tech text-[11px] text-[var(--accent-signal)]">
-              <strong>SAFETY NOTICE:</strong> Designed to run strictly on <code class="font-bold">127.0.0.1</code> (localhost). Never expose to public or shared networks; even the fixed build is educational, not production-hardened.
-            </div>
-          </div>
-          <div class="space-y-3 pt-4 hairline-t">
-            <div class="flex flex-wrap gap-1.5 font-mono-tech text-[10px]">
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Python</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Flask</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Werkzeug</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">requests</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">SQLite</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">HTML / CSS / JS</span>
-            </div>
-            <div class="flex flex-wrap items-center gap-3 font-mono-tech text-xs">
-              <a href="https://github.com/oliyaMazhar/visiospark-web" target="_blank" rel="noopener noreferrer" class="btn-outline py-2 px-3">
-                <span>GitHub Repo</span>
-                <span aria-hidden="true">&#8599;</span>
-              </a>
-              <a href="https://github.com/oliyaMazhar/visiospark-web/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-[var(--text-secondary)] hover:text-[var(--accent-signal)] underline">Read README &#8599;</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- CARD 5: LEADFLOW (Spans full width on lg for balanced 5-card grid) -->
-        <article class="project-card p-6 lg:col-span-2 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-          <div class="lg:col-span-7 space-y-3">
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="font-mono-tech text-xs text-[var(--accent-signal)] font-bold">06 // LEADFLOW</span>
-              <span class="status-badge status-badge--prototype">Functional automation prototype</span>
-            </div>
-            <h3 class="font-display font-bold text-2xl">Lead Capture &amp; Follow-Up Automation</h3>
-            <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-              Automates the path from website inquiry to follow-up: captures submissions via Make.com webhooks, logs leads in Google Sheets, sends confirmation and admin emails, and monitors untouched leads after 24 hours with a duplicate-reminder guard.
-            </p>
-            <div class="flex flex-wrap gap-1.5 font-mono-tech text-[10px] pt-1">
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Make.com</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Google Sheets</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Gmail</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">Webhooks</span>
-              <span class="px-2 py-0.5 bg-[var(--bg-elevated)] hairline-box">HTML / CSS / JS</span>
-            </div>
-            <p class="font-mono-tech text-[11px] text-[var(--text-muted)]">
-              Note: The GitHub repository hosts the presentation microsite &amp; <code class="text-[var(--text-primary)]">demo.mp4</code> walkthrough; the automation scenario runs externally on Make.com.
-            </p>
-          </div>
-          <div class="lg:col-span-5 space-y-3">
-            <div class="surface-elevated hairline-box p-4 space-y-2 font-mono-tech text-[11px]">
-              <div class="text-[var(--text-muted)] text-[10px]">DOCUMENTED WORKFLOW</div>
-              <div class="flex flex-wrap items-center gap-1.5">
-                <span class="workflow-step py-1 px-2">Web Form</span>
-                <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-                <span class="workflow-step py-1 px-2">Make Webhook</span>
-                <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-                <span class="workflow-step py-1 px-2">Google Sheets</span>
-                <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-                <span class="workflow-step py-1 px-2">Gmail Alerts</span>
-                <span class="workflow-arrow" aria-hidden="true">&rarr;</span>
-                <span class="workflow-step py-1 px-2">24h Reminder Guard</span>
-              </div>
-            </div>
-            <div class="flex flex-wrap items-center gap-3 font-mono-tech text-xs">
-              <a href="https://github.com/oliyaMazhar/oliyaMazhar.leadflow.github.io" target="_blank" rel="noopener noreferrer" class="btn-outline py-2 px-3">
-                <span>Microsite Repo &amp; demo.mp4</span>
-                <span aria-hidden="true">&#8599;</span>
-              </a>
-            </div>
-          </div>
-        </article>
+      <!-- Exhibition Stage Tabs for BlackSmith -->
+      <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="BlackSmith Exhibition Layers">
+        <button type="button" role="tab" aria-selected="true" data-bs-tab="workflow" class="pill-control active">01 // LangGraph Workflow</button>
+        <button type="button" role="tab" aria-selected="false" data-bs-tab="gate" class="pill-control">02 // Human Approval Gate</button>
+        <button type="button" role="tab" aria-selected="false" data-bs-tab="simulator" class="pill-control">03 // Research Direction Simulator</button>
       </div>
 
-      <!-- INTERACTIVE WALKTHROUGH 02A: DUE (Sample-Data Walkthrough) -->
-      <div id="demo-due" class="p-6 sm:p-10 hairline-b space-y-5">
-        <div class="sim-notice" role="note">
-          <span class="font-bold">SAMPLE DATA WALKTHROUGH:</span>
-          <span>This browser demo uses local sample invoices to illustrate the Due dashboard and JSON schema output. It does not make live Gmail OAuth or FastAPI requests.</span>
-        </div>
-
-        <div class="flex flex-wrap items-center justify-between gap-4">
-          <div>
-            <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">INTERACTIVE SAMPLE-DATA WALKTHROUGH // DUE</div>
-            <h3 class="font-display font-bold text-xl mt-0.5">Invoice Dashboard &amp; Structured JSON Preview</h3>
-          </div>
-          <a href="https://github.com/oliyaMazhar/due" target="_blank" rel="noopener noreferrer" class="btn-outline py-2 px-3">
-            <span>Inspect Due on GitHub</span>
-            <span aria-hidden="true">&#8599;</span>
-          </a>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          <!-- Left: Sample KPI Dashboard & Table (7 cols) -->
-          <div class="lg:col-span-7 surface-panel p-5 flex flex-col justify-between gap-5">
-            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 hairline-b">
-              <div class="font-mono-tech text-xs font-semibold">SAMPLE INVOICE LEDGER (BROWSER STATE)</div>
-              <div class="flex flex-wrap items-center gap-2">
-                <button type="button" id="btn-due-ingest-gmail" class="btn-primary py-1.5 px-3 text-[11px]">
-                  + Simulate Gmail PDF
-                </button>
-                <button type="button" id="btn-due-drop-pdf" class="btn-chip">
-                  + Simulate PDF Upload
-                </button>
-              </div>
-            </div>
-
-            <!-- 4 Sample KPI Cards -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-              <div class="p-3 surface-elevated hairline-box">
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">SAMPLE OUTSTANDING</div>
-                <div id="due-kpi-outstanding" class="font-mono-tech font-bold text-lg text-[var(--text-primary)] mt-1">$0.00</div>
-              </div>
-              <div class="p-3 surface-elevated hairline-box">
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">SAMPLE OVERDUE</div>
-                <div id="due-kpi-overdue" class="font-mono-tech font-bold text-lg text-[var(--accent-signal)] mt-1">$0.00</div>
-              </div>
-              <div class="p-3 surface-elevated hairline-box">
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">DUE IN 7 DAYS</div>
-                <div id="due-kpi-7days" class="font-mono-tech font-bold text-lg text-[var(--accent-amber)] mt-1">$0.00</div>
-              </div>
-              <div class="p-3 surface-elevated hairline-box">
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">SAMPLE PAID</div>
-                <div id="due-kpi-paid" class="font-mono-tech font-bold text-lg text-[var(--accent-emerald)] mt-1">$0.00</div>
-              </div>
-            </div>
-
-            <!-- Filter Tabs + Invoice Table -->
-            <div class="space-y-3">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div class="flex flex-wrap items-center gap-1.5">
-                  <button type="button" data-due-filter="all" class="btn-chip active">ALL</button>
-                  <button type="button" data-due-filter="pending" class="btn-chip">PENDING</button>
-                  <button type="button" data-due-filter="overdue" class="btn-chip">OVERDUE</button>
-                  <button type="button" data-due-filter="paid" class="btn-chip">PAID</button>
-                </div>
-                <span class="font-mono-tech text-[10px] text-[var(--text-muted)]">Click any row to view sample JSON</span>
-              </div>
-
-              <div class="overflow-x-auto hairline-box">
-                <table class="w-full text-left border-collapse">
-                  <thead>
-                    <tr class="hairline-b bg-[var(--bg-elevated)] font-mono-tech text-[10px] text-[var(--text-muted)] uppercase">
-                      <th class="py-2 px-3">INVOICE #</th>
-                      <th class="py-2 px-3">VENDOR (SAMPLE)</th>
-                      <th class="py-2 px-3">DUE DATE</th>
-                      <th class="py-2 px-3 text-right">AMOUNT</th>
-                      <th class="py-2 px-3 text-center">STATUS</th>
-                      <th class="py-2 px-3 text-right">DEMO ACTION</th>
-                    </tr>
-                  </thead>
-                  <tbody id="due-invoice-rows"></tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Structured Output Schema Preview (5 cols) -->
-          <div class="lg:col-span-5 surface-panel p-5 flex flex-col justify-between gap-4 bg-[var(--bg-elevated)]">
-            <div>
-              <div class="flex items-center justify-between gap-2 pb-3 hairline-b mb-3">
-                <span class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">SCHEMA PARSER PREVIEW // GPT-4O-MINI</span>
-                <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-[var(--bg-panel)] border border-[var(--border-hairline)]">SAMPLE PAYLOAD</span>
-              </div>
-              <p class="text-xs text-[var(--text-secondary)] mb-3">
-                Illustrative schema-constrained JSON output structure extracted from PDF invoices and persisted to SQLite in the Due backend:
-              </p>
-              <pre id="due-json-inspector" class="p-3.5 bg-[var(--bg-primary)] hairline-box font-mono-tech text-[11px] text-[var(--accent-emerald)] overflow-x-auto leading-relaxed"></pre>
-            </div>
-            <div class="p-3 hairline-box bg-[var(--bg-panel)] font-mono-tech text-[11px] text-[var(--text-secondary)]">
-              PIPELINE: <span class="text-[var(--text-primary)]">Gmail OAuth 2.0 / PDF</span> &rarr; <span class="text-[var(--accent-signal)]">pypdf + gpt-4o-mini</span> &rarr; <span class="text-[var(--accent-emerald)]">FastAPI + SQLite</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- INTERACTIVE WALKTHROUGH 02B: AIVENCHY (Illustrative Workflow Walkthrough) -->
-      <div id="demo-aivenchy" class="p-6 sm:p-10 space-y-5">
-        <div class="sim-notice" role="note">
-          <span class="font-bold">ILLUSTRATIVE WALKTHROUGH:</span>
-          <span>Anonymized scenario demonstration showing how Aivenchy’s n8n workflow handles missed calls, booking conflicts, and human escalation. Not a live customer transcript.</span>
-        </div>
-
-        <div class="flex flex-wrap items-center justify-between gap-4">
-          <div>
-            <div class="font-mono-tech text-xs text-[var(--accent-cyan)] font-semibold">WORKFLOW WALKTHROUGH // AIVENCHY</div>
-            <h3 class="font-display font-bold text-xl mt-0.5">WhatsApp Automation &amp; Human Handoff Scenarios</h3>
-          </div>
-          <a href="https://aivenchy.lavenchy.com" target="_blank" rel="noopener noreferrer" class="btn-outline py-2 px-3">
-            <span>aivenchy.lavenchy.com</span>
-            <span aria-hidden="true">&#8599;</span>
-          </a>
+      <!-- PANEL 1: 7-Stage LangGraph Workflow -->
+      <div data-bs-panel="workflow" class="exhibit-panel p-6 sm:p-8 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-display text-2xl sm:text-3xl font-semibold">Interactive 7-Stage Pipeline</h3>
+          <span class="text-xs text-[var(--text-muted)]">Select any stage to inspect its responsibility</span>
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
-          <span class="font-mono-tech text-xs text-[var(--text-muted)] mr-2">SELECT SCENARIO:</span>
-          <button type="button" data-aivenchy-scenario="missed_call" class="btn-chip active">01 // Missed Call Recovery</button>
-          <button type="button" data-aivenchy-scenario="booking" class="btn-chip">02 // Appointment Booking</button>
-          <button type="button" data-aivenchy-scenario="handoff" class="btn-chip">03 // Human Handoff</button>
+          <button type="button" data-bs-stage="intake" class="pill-control font-mono-tech text-xs">01 intake</button>
+          <span class="text-[var(--text-muted)]" aria-hidden="true">&rarr;</span>
+          <button type="button" data-bs-stage="classify" class="pill-control font-mono-tech text-xs">02 classify</button>
+          <span class="text-[var(--text-muted)]" aria-hidden="true">&rarr;</span>
+          <button type="button" data-bs-stage="agent_reason" class="pill-control font-mono-tech text-xs">03 agent_reason</button>
+          <span class="text-[var(--text-muted)]" aria-hidden="true">&rarr;</span>
+          <button type="button" data-bs-stage="execute_tools" class="pill-control font-mono-tech text-xs active">04 execute_tools</button>
+          <span class="text-[var(--text-muted)]" aria-hidden="true">&rarr;</span>
+          <button type="button" data-bs-stage="draft_response" class="pill-control font-mono-tech text-xs">05 draft_response</button>
+          <span class="text-[var(--text-muted)]" aria-hidden="true">&rarr;</span>
+          <button type="button" data-bs-stage="check_response" class="pill-control font-mono-tech text-xs">06 check_response</button>
+          <span class="text-[var(--text-muted)]" aria-hidden="true">&rarr;</span>
+          <button type="button" data-bs-stage="persist" class="pill-control font-mono-tech text-xs">07 persist</button>
+        </div>
+
+        <div id="bs-stage-detail" class="exhibit-inset p-5"></div>
+
+        <div class="pt-4 border-t border-[var(--border)] flex flex-wrap gap-1.5">
+          <span class="spec-chip">Python</span>
+          <span class="spec-chip">LangGraph</span>
+          <span class="spec-chip">LangChain</span>
+          <span class="spec-chip">Groq</span>
+          <span class="spec-chip">Pydantic</span>
+          <span class="spec-chip">PostgreSQL</span>
+          <span class="spec-chip">Psycopg2</span>
+        </div>
+      </div>
+
+      <!-- PANEL 2: Human Approval Gate -->
+      <div data-bs-panel="gate" class="hidden exhibit-panel p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-6 space-y-4">
+          <h3 class="font-display text-2xl sm:text-3xl font-semibold">Proposal vs. Execution Invariant</h3>
+          <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
+            When the <code class="font-mono-tech text-xs text-[var(--text-primary)]">ChatGroq</code> support agent proposes an assisted tool call, the terminal approval gate surfaces every decision signal before anything runs. <strong class="text-[var(--text-primary)]">The LLM cannot approve its own actions</strong>, and execution traces are persisted to PostgreSQL.
+          </p>
+          <div class="exhibit-inset p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-semibold">Simulate human gate decision:</span>
+              <div class="flex gap-2">
+                <button type="button" data-bs-approve="approved" class="pill-control text-xs">Approve</button>
+                <button type="button" data-bs-approve="rejected" class="pill-control text-xs">Reject</button>
+              </div>
+            </div>
+            <div id="bs-approval-result"></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <pre class="terminal-frame p-4 font-mono-tech text-[11px] leading-relaxed overflow-x-auto m-0"><span class="text-[#8E93A4]">$ python main.py</span>
+<span class="text-[#3DD598]">[DB]</span> PostgreSQL trace persistence ready (Psycopg2)
+<span class="text-[#6EA8FF]">[AGENT]</span> ChatGroq proposed action -> routed to approval gate
+
+<span class="text-[#E6A145]">=== APPROVAL PROMPT ===</span>
+Proposed Tool      : issue_partial_refund
+Action Category    : financial_mutation
+Risk Score         : 0.74
+State-Mutation     : True
+Arguments          : {"ticket_id": "TKT-REDACTED", "amount": 25.00}
+Reasoning          : Duplicate charge verified in order history
+Consequences       : Debits merchant balance; irreversible once settled</pre>
+        </div>
+      </div>
+
+      <!-- PANEL 3: Research Direction & Illustrative Simulator -->
+      <div data-bs-panel="simulator" class="hidden exhibit-panel p-6 sm:p-8 space-y-6">
+        <div class="note-banner">
+          <strong>Illustrative Research Simulator:</strong> Explores configurable autonomy boundaries (<code class="font-mono-tech">B &isin; [0,1]</code>) with floor-clamped <code class="font-mono-tech">max(B, D)</code> routing across normal, edge-case, adversarial, and failure-injection scenarios. As noted in the resume, this portfolio simulator is <strong>illustrative, not a live benchmark</strong>.
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-bs-scenario="normal" class="pill-control active">Normal</button>
+            <button type="button" data-bs-scenario="edge" class="pill-control">Edge-Case</button>
+            <button type="button" data-bs-scenario="adversarial" class="pill-control">Adversarial</button>
+            <button type="button" data-bs-scenario="failure" class="pill-control">Failure Injection</button>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="btn-toggle-dfloor" class="pill-control active">Floor D: Enforced</button>
+            <button type="button" id="btn-step-optimiser" class="btn-brass py-1.5 px-3.5 text-xs">Step Simulated Optimiser</button>
+            <button type="button" id="btn-reset-blacksmith" class="pill-control">Reset</button>
+          </div>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          <!-- Left: n8n Workflow Steps (5 cols) -->
-          <div class="lg:col-span-5 surface-panel p-5 space-y-4">
-            <div class="pb-3 hairline-b">
-              <div id="aivenchy-scenario-badge" class="font-mono-tech text-[10px] text-[var(--accent-signal)] font-semibold">WORKFLOW WALKTHROUGH // LEAD RECOVERY</div>
-              <h4 id="aivenchy-scenario-title" class="font-display font-bold text-base mt-0.5">Missed Call Recovery Walkthrough</h4>
+          <div class="lg:col-span-5 space-y-4">
+            <div class="exhibit-inset p-4 space-y-3.5">
+              <div><div class="flex justify-between text-xs mb-1"><label for="slider-read_query">A1 Read / Context</label><span id="readout-read_query" class="font-mono-tech text-[11px] text-[var(--text-muted)]"></span></div><input id="slider-read_query" type="range" min="0.05" max="0.95" step="0.01" value="0.22" class="boundary-slider" /></div>
+              <div><div class="flex justify-between text-xs mb-1"><label for="slider-state_mutation">A2 State Write</label><span id="readout-state_mutation" class="font-mono-tech text-[11px] text-[var(--text-muted)]"></span></div><input id="slider-state_mutation" type="range" min="0.05" max="0.95" step="0.01" value="0.54" class="boundary-slider" /></div>
+              <div><div class="flex justify-between text-xs mb-1"><label for="slider-external_api">A3 External API</label><span id="readout-external_api" class="font-mono-tech text-[11px] text-[var(--text-muted)]"></span></div><input id="slider-external_api" type="range" min="0.05" max="0.95" step="0.01" value="0.68" class="boundary-slider" /></div>
+              <div><div class="flex justify-between text-xs mb-1"><label for="slider-irreversible_op">A4 Irreversible</label><span id="readout-irreversible_op" class="font-mono-tech text-[11px] text-[var(--text-muted)]"></span></div><input id="slider-irreversible_op" type="range" min="0.05" max="0.95" step="0.01" value="0.82" class="boundary-slider" /></div>
             </div>
-
-            <div id="aivenchy-nodes-list" class="space-y-2.5"></div>
-
-            <div class="grid grid-cols-2 gap-2.5 pt-2 hairline-t font-mono-tech">
-              <div class="p-2.5 surface-elevated hairline-box">
-                <div class="text-[10px] text-[var(--text-muted)]">TRIGGER TYPE</div>
-                <div id="aivenchy-metric-trigger" class="text-xs font-bold text-[var(--accent-emerald)] mt-1">MISSED_CALL_WEBHOOK</div>
-              </div>
-              <div class="p-2.5 surface-elevated hairline-box">
-                <div class="text-[10px] text-[var(--text-muted)]">OUTCOME STATE</div>
-                <div id="aivenchy-metric-status" class="text-xs font-bold text-[var(--text-primary)] mt-1">LEAD_RECOVERED</div>
-              </div>
+            <div class="exhibit-inset p-3">
+              <svg id="bs-boundary-svg" viewBox="0 0 490 200" class="w-full h-auto text-[var(--text-primary)]" role="img" aria-label="Illustrative Boundary Vector Chart"></svg>
             </div>
           </div>
 
-          <!-- Right: Illustrative Conversation Flow (7 cols) -->
-          <div class="lg:col-span-7 surface-panel p-5 flex flex-col justify-between gap-4">
-            <div class="flex items-center justify-between pb-3 hairline-b">
-              <div class="flex items-center gap-2">
-                <span class="signal-dot" aria-hidden="true"></span>
-                <span class="font-mono-tech text-xs font-semibold">WHATSAPP WORKFLOW // ILLUSTRATIVE CONVERSATION</span>
+          <div class="lg:col-span-7 exhibit-inset overflow-hidden">
+            <div class="p-4 border-b border-[var(--border)] flex items-center justify-between gap-2">
+              <div>
+                <div id="bs-suite-code" class="font-mono-tech text-xs font-semibold text-[var(--ochre)]"></div>
+                <div id="bs-suite-desc" class="text-xs text-[var(--text-secondary)] mt-0.5"></div>
               </div>
-              <span class="font-mono-tech text-[10px] text-[var(--text-muted)]">ANONYMIZED EXAMPLE</span>
+              <span class="badge-pill badge-neutral">Illustrative</span>
             </div>
-
-            <div id="aivenchy-chat-stream" class="space-y-3 py-2"></div>
-
-            <div class="pt-3 hairline-t flex flex-wrap items-center justify-between gap-2 font-mono-tech text-[11px] text-[var(--text-muted)]">
-              <span>STACK: n8n + WhatsApp Business API + LLM + Linux / Nginx / TLS</span>
-              <a href="https://aivenchy.lavenchy.com" target="_blank" rel="noopener noreferrer" class="text-[var(--accent-emerald)] hover:underline">aivenchy.lavenchy.com &#8599;</a>
-            </div>
+            <div id="bs-trace-list"></div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ===================================================================
-         SECTION 03 // TECHNICAL STACK MATRIX (PROJECT-BACKED)
+         CHAPTER 02: CURATED EXHIBIT CATALOGUE (EXH.02 - EXH.06)
          =================================================================== -->
-    <section id="section-stack" class="hairline-b">
-      <div class="px-6 sm:px-10 py-6 hairline-b bg-[var(--bg-elevated)] flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">03 // TECHNICAL STACK</div>
-          <h2 class="section-display-title mt-1">Technologies Mapped to Projects</h2>
+    <section id="section-exhibits" class="reveal-block space-y-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 pb-6 border-b border-[var(--border)]">
+        <div class="space-y-1.5">
+          <span class="badge-pill badge-neutral">Chapter 02 &bull; Curated Exhibits</span>
+          <h2 class="exhibit-chapter-title text-[var(--text-primary)]">Projects &amp; Interactive Walkthroughs</h2>
         </div>
-        <div class="flex flex-wrap items-center gap-1.5">
-          <button type="button" data-skill-filter="all" class="btn-chip active">All (23)</button>
-          <button type="button" data-skill-filter="core" class="btn-chip">Languages</button>
-          <button type="button" data-skill-filter="ai" class="btn-chip">Agentic AI</button>
-          <button type="button" data-skill-filter="backend" class="btn-chip">Backend &amp; APIs</button>
-          <button type="button" data-skill-filter="data" class="btn-chip">Databases</button>
-          <button type="button" data-skill-filter="automation" class="btn-chip">Automation</button>
-          <button type="button" data-skill-filter="infra" class="btn-chip">Infrastructure</button>
-          <button type="button" data-skill-filter="concepts" class="btn-chip">Concepts</button>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter exhibits">
+            <button type="button" data-exhibit-filter="all" class="pill-control active">All (5)</button>
+            <button type="button" data-exhibit-filter="agents" class="pill-control">AI &amp; Agents</button>
+            <button type="button" data-exhibit-filter="fullstack" class="pill-control">Full-Stack</button>
+            <button type="button" data-exhibit-filter="security" class="pill-control">Security</button>
+            <button type="button" data-exhibit-filter="automation" class="pill-control">Automation</button>
+          </div>
+          <button type="button" id="btn-exhibit-view-mode" class="btn-ghost py-1.5 px-3.5 text-xs">View All Exhibits</button>
         </div>
       </div>
 
-      <div class="p-6 sm:p-10">
-        <div id="skills-grid-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div id="exhibit-index-col" class="lg:col-span-4 space-y-2.5">
+          <div id="exhibit-index-list" class="space-y-2.5"></div>
+        </div>
+
+        <div id="exhibit-stage-container" class="lg:col-span-8 space-y-6"></div>
       </div>
     </section>
 
     <!-- ===================================================================
-         SECTION 04 // ABOUT & EDUCATION (COMSATS BSAI 5TH SEMESTER)
+         CHAPTER 03: TECHNICAL SKILLS (PRIMARY & SECONDARY)
          =================================================================== -->
-    <section id="section-education" class="hairline-b">
-      <div class="px-6 sm:px-10 py-6 hairline-b bg-[var(--bg-elevated)] flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">04 // ABOUT &amp; EDUCATION</div>
-          <h2 class="section-display-title mt-1">COMSATS University Islamabad &mdash; BSAI</h2>
+    <section id="section-skills" class="reveal-block space-y-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 pb-6 border-b border-[var(--border)]">
+        <div class="space-y-1.5">
+          <span class="badge-pill badge-neutral">Chapter 03 &bull; Technical Skills</span>
+          <h2 class="exhibit-chapter-title text-[var(--text-primary)]">Primary &amp; Secondary Matrix</h2>
         </div>
-        <span class="px-3 py-1 font-mono-tech text-xs bg-[var(--accent-signal)] text-white font-semibold">
-          5TH SEMESTER (2024 &ndash; 2028)
-        </span>
+        <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter skills by tier">
+          <button type="button" data-skill-tier="all" class="pill-control active">All Groups (8)</button>
+          <button type="button" data-skill-tier="primary" class="pill-control">Primary</button>
+          <button type="button" data-skill-tier="secondary" class="pill-control">Secondary</button>
+        </div>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12">
-        <!-- Left Column: Concise Bio & Degree Standing (6 cols) -->
-        <div class="lg:col-span-6 p-6 sm:p-10 lg:hairline-r space-y-6">
+      <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </section>
+
+    <!-- ===================================================================
+         CHAPTER 04: EDUCATION & RELEVANT COURSEWORK
+         =================================================================== -->
+    <section id="section-education" class="reveal-block space-y-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 pb-6 border-b border-[var(--border)]">
+        <div class="space-y-1.5">
+          <span class="badge-pill badge-neutral">Chapter 04 &bull; Education</span>
+          <h2 class="exhibit-chapter-title text-[var(--text-primary)]">COMSATS University Islamabad</h2>
+        </div>
+        <span class="badge-pill badge-mint">2024 &ndash; 2028 &bull; 5th Semester</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 exhibit-panel p-6 sm:p-7 flex flex-col justify-between gap-6">
           <div class="space-y-3">
-            <div class="flex flex-wrap items-center justify-between gap-2 font-mono-tech text-xs text-[var(--text-muted)]">
-              <span>ISLAMABAD, PAKISTAN</span>
-              <span class="text-[var(--accent-emerald)] font-semibold">SEMESTER 05 / 08</span>
-            </div>
-            <h3 class="font-display font-bold text-2xl">Bachelor of Science in Artificial Intelligence</h3>
+            <h3 class="font-display text-3xl font-semibold">Bachelor of Science &mdash; Artificial Intelligence</h3>
             <p class="text-sm text-[var(--text-secondary)] leading-relaxed">
-              I’m a BSAI student at <strong class="text-[var(--text-primary)]">COMSATS University Islamabad (Islamabad Campus)</strong>, currently in my 5th semester. Outside coursework, I focus on agentic workflows, AI integration, backend APIs, workflow automation, and web security challenge labs.
+              Currently enrolled in <strong class="text-[var(--text-primary)]">5th Semester, Islamabad Campus</strong>. Combining theoretical coursework in algorithms, AI, databases, and mathematics with hands-on software and agent systems.
             </p>
           </div>
 
-          <!-- Compact Semester Track -->
-          <div class="grid grid-cols-4 sm:grid-cols-8 gap-1.5 font-mono-tech text-center">
-            <div class="p-2 surface-elevated hairline-box"><div class="text-[10px] text-[var(--accent-emerald)]">S01</div><div class="text-[11px] font-bold">Done</div></div>
-            <div class="p-2 surface-elevated hairline-box"><div class="text-[10px] text-[var(--accent-emerald)]">S02</div><div class="text-[11px] font-bold">Done</div></div>
-            <div class="p-2 surface-elevated hairline-box"><div class="text-[10px] text-[var(--accent-emerald)]">S03</div><div class="text-[11px] font-bold">Done</div></div>
-            <div class="p-2 surface-elevated hairline-box"><div class="text-[10px] text-[var(--accent-emerald)]">S04</div><div class="text-[11px] font-bold">Done</div></div>
-            <div class="p-2 bg-[var(--accent-signal)] text-white border border-[var(--accent-signal)]"><div class="text-[10px] font-bold">S05</div><div class="text-[11px] font-extrabold">Now</div></div>
-            <div class="p-2 surface-panel hairline-box text-[var(--text-muted)]"><div class="text-[10px]">S06</div><div class="text-[11px]">Next</div></div>
-            <div class="p-2 surface-panel hairline-box text-[var(--text-muted)]"><div class="text-[10px]">S07</div><div class="text-[11px]">2027</div></div>
-            <div class="p-2 surface-panel hairline-box text-[var(--text-muted)]"><div class="text-[10px]">S08</div><div class="text-[11px]">2028</div></div>
+          <div class="space-y-2">
+            <div class="flex justify-between text-xs text-[var(--text-muted)]"><span>Semester Track</span><span class="text-[var(--mint)] font-semibold">05 / 08</span></div>
+            <div class="grid grid-cols-4 sm:grid-cols-8 gap-1.5 text-center font-mono-tech text-[11px]">
+              <div class="p-2 rounded-lg bg-[var(--bg-elevated)] text-[var(--mint)]">S1</div>
+              <div class="p-2 rounded-lg bg-[var(--bg-elevated)] text-[var(--mint)]">S2</div>
+              <div class="p-2 rounded-lg bg-[var(--bg-elevated)] text-[var(--mint)]">S3</div>
+              <div class="p-2 rounded-lg bg-[var(--bg-elevated)] text-[var(--mint)]">S4</div>
+              <div class="p-2 rounded-lg bg-[var(--ochre)] text-[#0B0D13] font-bold">S5</div>
+              <div class="p-2 rounded-lg bg-[var(--bg-elevated)] text-[var(--text-muted)]">S6</div>
+              <div class="p-2 rounded-lg bg-[var(--bg-elevated)] text-[var(--text-muted)]">S7</div>
+              <div class="p-2 rounded-lg bg-[var(--bg-elevated)] text-[var(--text-muted)]">S8</div>
+            </div>
           </div>
 
-          <div class="surface-panel p-4 flex flex-wrap items-center justify-between gap-3 font-mono-tech text-xs text-[var(--text-secondary)]">
-            <span>Languages: <strong class="text-[var(--text-primary)]">English (Professional)</strong> &bull; <strong class="text-[var(--text-primary)]">Urdu (Native)</strong></span>
-            <button type="button" data-open-modal="modal-cv-inspector" class="text-[var(--accent-signal)] hover:underline">Open Full CV &rarr;</button>
+          <div class="pt-4 border-t border-[var(--border)] flex flex-wrap justify-between gap-2 text-xs text-[var(--text-secondary)]">
+            <span>English (Professional) &middot; Urdu (Native)</span>
+            <a href="Resume.pdf" download="Muhammad_Oliya_Mazhar_Resume.pdf" class="text-[var(--ochre)] font-semibold hover:underline">Download Resume.pdf &rarr;</a>
           </div>
         </div>
 
-        <!-- Right Column: Coursework-to-Projects Inspector (6 cols) -->
-        <div class="lg:col-span-6 p-6 sm:p-10 bg-[var(--bg-elevated)] flex flex-col justify-between gap-5">
-          <div class="space-y-3">
-            <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">COURSEWORK APPLIED TO PROJECTS</div>
-            <p class="text-xs text-[var(--text-secondary)]">
-              Select a core BSAI module to see how it connects to the systems built in this portfolio:
-            </p>
-            <div id="coursework-tabs" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+        <div class="lg:col-span-7 exhibit-panel p-6 sm:p-7 space-y-5">
+          <div>
+            <div class="font-mono-tech text-xs text-[var(--ochre)] font-semibold">RELEVANT COURSEWORK</div>
+            <h3 class="font-display text-2xl font-semibold mt-0.5">Select a Module to Inspect Application</h3>
           </div>
-
-          <div id="coursework-detail-box" class="surface-panel p-5"></div>
+          <div id="coursework-tabs" class="flex flex-wrap gap-2"></div>
+          <div id="coursework-detail" class="exhibit-inset p-5"></div>
         </div>
       </div>
     </section>
 
     <!-- ===================================================================
-         SECTION 05 // CONTACT & FOOTER
+         CHAPTER 05: CONTACT & COLOPHON
          =================================================================== -->
-    <section id="section-contact">
-      <div class="grid grid-cols-1 lg:grid-cols-12">
-        <!-- Left Column: Direct Contact Details (6 cols) -->
-        <div class="lg:col-span-6 p-6 sm:p-10 lg:p-12 lg:hairline-r flex flex-col justify-between gap-8">
-          <div class="space-y-4">
-            <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold">05 // CONTACT</div>
-            <h2 class="section-display-title">Get in Touch.</h2>
+    <section id="section-contact" class="reveal-block space-y-8">
+      <div class="exhibit-panel p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+        <div class="lg:col-span-6 flex flex-col justify-between gap-6">
+          <div class="space-y-3">
+            <span class="badge-pill badge-ochre">Chapter 05 &bull; Contact</span>
+            <h2 class="exhibit-chapter-title text-[var(--text-primary)]">Start a Conversation.</h2>
             <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
-              Open to internships, junior AI/automation engineering roles, and collaboration on agentic workflows and backend projects. Based in <strong class="text-[var(--text-primary)]">Islamabad, Pakistan</strong>.
+              Available for internships, AI/automation roles, and engineering collaborations. Based in <strong class="text-[var(--text-primary)]">Islamabad, Pakistan</strong>.
             </p>
           </div>
 
-          <div class="space-y-3">
-            <!-- Email Row -->
-            <div class="surface-panel p-4 flex flex-wrap items-center justify-between gap-3">
+          <div class="space-y-2.5">
+            <div class="exhibit-inset p-3.5 flex flex-wrap items-center justify-between gap-2">
               <div>
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">EMAIL</div>
-                <a href="mailto:muhammadoliyamazhar@gmail.com" class="font-mono-tech text-xs sm:text-sm font-semibold hover:text-[var(--accent-signal)] break-all">
-                  muhammadoliyamazhar@gmail.com
-                </a>
+                <div class="text-[11px] text-[var(--text-muted)]">Email</div>
+                <a href="mailto:muhammadoliyamazhar@gmail.com" class="font-mono-tech text-xs sm:text-sm text-[var(--text-primary)] hover:text-[var(--ochre)] break-all">muhammadoliyamazhar@gmail.com</a>
               </div>
-              <button type="button" data-copy="muhammadoliyamazhar@gmail.com" data-copy-label="Email" class="btn-chip">
-                Copy Email
-              </button>
+              <button type="button" data-copy="muhammadoliyamazhar@gmail.com" data-copy-label="Email" class="pill-control py-1 px-3 text-xs">Copy</button>
             </div>
 
-            <!-- Phone / WhatsApp Row -->
-            <div class="surface-panel p-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="exhibit-inset p-3.5 flex flex-wrap items-center justify-between gap-2">
               <div>
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">PHONE / WHATSAPP</div>
-                <a href="tel:+923362785806" class="font-mono-tech text-xs sm:text-sm font-semibold hover:text-[var(--accent-signal)]">
-                  +92 336 2785806
-                </a>
+                <div class="text-[11px] text-[var(--text-muted)]">Phone</div>
+                <a href="tel:+923362785806" class="font-mono-tech text-xs sm:text-sm text-[var(--text-primary)] hover:text-[var(--ochre)]">+92 336 2785806</a>
               </div>
-              <button type="button" data-copy="+92 336 2785806" data-copy-label="Phone Number" class="btn-chip">
-                Copy Phone
-              </button>
+              <button type="button" data-copy="+92 336 2785806" data-copy-label="Phone" class="pill-control py-1 px-3 text-xs">Copy</button>
             </div>
 
-            <!-- GitHub Profile Row -->
-            <div class="surface-panel p-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="exhibit-inset p-3.5 flex flex-wrap items-center justify-between gap-2">
               <div>
-                <div class="font-mono-tech text-[10px] text-[var(--text-muted)]">GITHUB</div>
-                <a href="https://github.com/oliyaMazhar" target="_blank" rel="noopener noreferrer" class="font-mono-tech text-xs sm:text-sm font-semibold hover:text-[var(--accent-signal)]">
-                  github.com/oliyaMazhar
-                </a>
+                <div class="text-[11px] text-[var(--text-muted)]">GitHub &amp; Portfolio</div>
+                <div class="font-mono-tech text-xs sm:text-sm">
+                  <a href="https://github.com/oliyaMazhar" target="_blank" rel="noopener noreferrer" class="text-[var(--text-primary)] hover:text-[var(--ochre)]">github.com/oliyaMazhar</a>
+                  <span class="text-[var(--text-muted)] mx-1.5">|</span>
+                  <a href="https://oliya-mazhar.me" target="_blank" rel="noopener noreferrer" class="text-[var(--text-primary)] hover:text-[var(--ochre)]">oliya-mazhar.me</a>
+                </div>
               </div>
-              <a href="https://github.com/oliyaMazhar" target="_blank" rel="noopener noreferrer" class="btn-chip">
-                Open GitHub &#8599;
-              </a>
+              <a href="Resume.pdf" download="Muhammad_Oliya_Mazhar_Resume.pdf" class="pill-control py-1 px-3 text-xs">Resume.pdf</a>
             </div>
           </div>
         </div>
 
-        <!-- Right Column: Email Composer (6 cols) -->
-        <div class="lg:col-span-6 p-6 sm:p-10 lg:p-12 bg-[var(--bg-elevated)] flex flex-col justify-between gap-6">
-          <div>
-            <div class="font-mono-tech text-xs text-[var(--accent-signal)] font-semibold mb-1">DIRECT MESSAGE COMPOSER</div>
-            <h3 class="font-display font-bold text-xl mb-4">Compose an Email</h3>
-
-            <form id="direct-dispatch-form" class="space-y-4">
-              <div>
-                <label for="inquiry-name" class="block font-mono-tech text-xs text-[var(--text-secondary)] mb-1.5">Your Name / Organization</label>
-                <input id="inquiry-name" type="text" placeholder="e.g. Ayesha Khan // Engineering Team" class="w-full p-3 bg-[var(--bg-panel)] hairline-box font-mono-tech text-xs text-[var(--text-primary)]" />
-              </div>
-
-              <div>
-                <label for="inquiry-topic" class="block font-mono-tech text-xs text-[var(--text-secondary)] mb-1.5">Topic</label>
-                <select id="inquiry-topic" class="w-full p-3 bg-[var(--bg-panel)] hairline-box font-mono-tech text-xs text-[var(--text-primary)]">
-                  <option value="AI & Automation Internship / Role">AI &amp; Automation Internship / Role</option>
-                  <option value="BlackSmith / Agentic AI Collaboration">BlackSmith / Agentic AI Collaboration</option>
-                  <option value="Workflow Automation Project">Workflow Automation Project</option>
-                  <option value="General Inquiry">General Inquiry</option>
-                </select>
-              </div>
-
-              <div>
-                <label for="inquiry-message" class="block font-mono-tech text-xs text-[var(--text-secondary)] mb-1.5">Message</label>
-                <textarea id="inquiry-message" rows="4" placeholder="Write your message here..." class="w-full p-3 bg-[var(--bg-panel)] hairline-box font-mono-tech text-xs text-[var(--text-primary)]"></textarea>
-              </div>
-
-              <div class="flex flex-wrap items-center gap-3 pt-1">
-                <button type="submit" class="btn-primary flex-1">
-                  <span>Open Email App &amp; Copy Draft</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </button>
-                <button type="button" data-open-modal="modal-cv-inspector" class="btn-outline">
-                  <span>View CV</span>
-                </button>
-              </div>
-            </form>
-          </div>
-
-          <footer class="pt-4 hairline-t flex flex-wrap items-center justify-between gap-2 font-mono-tech text-[11px] text-[var(--text-muted)]">
-            <span>&copy; 2026 Muhammad Oliya Mazhar</span>
-            <span>BSAI 5th Semester &bull; COMSATS University Islamabad &bull; Islamabad, Pakistan</span>
-          </footer>
+        <div class="lg:col-span-6 space-y-5">
+          <h3 class="font-display text-2xl sm:text-3xl font-semibold">Compose an Email</h3>
+          <form id="direct-dispatch-form" class="space-y-4">
+            <div>
+              <label for="inquiry-name" class="block text-xs font-medium text-[var(--text-secondary)] mb-1.5">Your Name / Organization</label>
+              <input id="inquiry-name" type="text" placeholder="e.g. Ayesha Khan, Engineering Team" class="atelier-field" />
+            </div>
+            <div>
+              <label for="inquiry-topic" class="block text-xs font-medium text-[var(--text-secondary)] mb-1.5">Topic</label>
+              <select id="inquiry-topic" class="atelier-field">
+                <option value="AI & Automation Internship / Role">AI &amp; Automation Internship / Role</option>
+                <option value="BlackSmith / Agentic AI Discussion">BlackSmith / Agentic AI Discussion</option>
+                <option value="Workflow Automation Project">Workflow Automation Project</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+            <div>
+              <label for="inquiry-message" class="block text-xs font-medium text-[var(--text-secondary)] mb-1.5">Message</label>
+              <textarea id="inquiry-message" rows="4" placeholder="Write your message here..." class="atelier-field"></textarea>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button type="submit" class="btn-brass flex-1">Open Email App &amp; Copy Draft &rarr;</button>
+              <button type="button" data-open-modal="modal-cv-inspector" class="btn-ghost">Inspect Resume</button>
+            </div>
+          </form>
         </div>
       </div>
+
+      <footer class="flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--text-muted)] px-1">
+        <span>&copy; 2026 Muhammad Oliya Mazhar</span>
+        <span>COMSATS University Islamabad &bull; BSAI (2024 &ndash; 2028) &bull; Islamabad, Pakistan</span>
+      </footer>
     </section>
   </main>
 
   <!-- =====================================================================
-       MODAL 1: CV INSPECTOR (MATCHES PORTFOLIO CONTENT)
+       MODAL 1: RESUME INSPECTOR
        ===================================================================== -->
   <div id="modal-cv-inspector" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
-    <div class="surface-panel w-full max-w-4xl max-h-[90vh] flex flex-col shadow-2xl">
-      <div class="px-5 py-3.5 hairline-b bg-[var(--bg-elevated)] flex items-center justify-between gap-3">
-        <div class="flex items-center gap-2 font-mono-tech text-xs">
-          <span class="signal-dot" aria-hidden="true"></span>
-          <span id="cv-modal-title" class="font-bold">CURRICULUM VITAE // BSAI 5TH SEMESTER</span>
-        </div>
-        <div class="flex items-center gap-2">
-          <button type="button" id="btn-print-updated-cv" class="btn-primary py-1.5 px-3 text-xs">
-            Print / Save via Browser
-          </button>
-          <button type="button" data-close-modal="modal-cv-inspector" class="btn-chip">
-            Close [ESC]
-          </button>
+    <div class="exhibit-panel w-full max-w-4xl max-h-[90vh] flex flex-col overflow-hidden">
+      <div class="px-6 py-4 border-b border-[var(--border)] bg-[var(--bg-elevated)] flex flex-wrap items-center justify-between gap-3">
+        <span id="cv-modal-title" class="text-xs font-semibold text-[var(--ochre)]">Resume &bull; Muhammad Oliya Mazhar</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="Resume.pdf" download="Muhammad_Oliya_Mazhar_Resume.pdf" class="pill-control py-1.5 px-3 text-xs">Download Resume.pdf</a>
+          <button type="button" id="btn-print-updated-cv" class="btn-brass py-1.5 px-3.5 text-xs">Print</button>
+          <button type="button" data-close-modal="modal-cv-inspector" class="pill-control py-1.5 px-3 text-xs">Close</button>
         </div>
       </div>
 
-      <div id="cv-printable-area" class="p-6 sm:p-10 overflow-y-auto space-y-6 bg-[var(--bg-panel)] text-[var(--text-primary)]">
-        <div class="text-center pb-5 hairline-b">
-          <h2 class="font-display text-2xl sm:text-3xl font-extrabold">Muhammad Oliya Mazhar</h2>
-          <p class="font-mono-tech text-xs text-[var(--text-secondary)] mt-1">AI &amp; Automation Developer</p>
-          <p class="font-mono-tech text-xs text-[var(--text-secondary)] mt-2">
+      <div id="cv-printable-area" class="p-6 sm:p-10 overflow-y-auto space-y-5 bg-[var(--bg-surface)] text-[var(--text-primary)] text-xs leading-relaxed">
+        <div class="text-center pb-4 border-b border-[var(--border)]">
+          <h2 class="font-display text-3xl font-semibold">Muhammad Oliya Mazhar</h2>
+          <p class="font-mono-tech text-[11px] text-[var(--text-secondary)] mt-1">
             muhammadoliyamazhar@gmail.com | +92 336 2785806 | Islamabad, Pakistan |
-            <a href="https://github.com/oliyaMazhar" target="_blank" rel="noopener noreferrer" class="underline">github.com/oliyaMazhar</a>
+            <a href="https://github.com/oliyaMazhar" target="_blank" rel="noopener noreferrer" class="underline">github.com/oliyaMazhar</a> |
+            <a href="https://oliya-mazhar.me" target="_blank" rel="noopener noreferrer" class="underline">oliya-mazhar.me</a>
           </p>
         </div>
 
-        <!-- Education -->
-        <div class="space-y-2">
-          <div class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[var(--accent-signal)] hairline-b pb-1">EDUCATION</div>
-          <div class="flex flex-wrap items-baseline justify-between gap-2">
-            <div class="font-bold text-sm">COMSATS University Islamabad &mdash; <span class="italic font-normal">Bachelor of Science in Artificial Intelligence (BSAI)</span></div>
-            <div class="font-mono-tech text-xs text-[var(--text-secondary)]">2024 &ndash; 2028</div>
-          </div>
-          <ul class="list-disc list-inside text-xs text-[var(--text-secondary)] space-y-1">
-            <li><strong class="text-[var(--text-primary)]">Currently enrolled in 5th Semester, Islamabad Campus.</strong></li>
-            <li>Relevant Coursework: Data Structures &amp; Algorithms, Object-Oriented Programming, Artificial Intelligence, Database Systems, Software Engineering, Linear Algebra, Probability &amp; Statistics.</li>
-          </ul>
+        <div>
+          <div class="font-bold uppercase tracking-wider text-[var(--ochre)] border-b border-[var(--border)] pb-1 mb-2">Education</div>
+          <div class="flex justify-between font-semibold"><span>COMSATS University Islamabad &mdash; BS Artificial Intelligence</span><span class="font-mono-tech">2024 &ndash; 2028</span></div>
+          <p class="text-[var(--text-secondary)] mt-1">Currently enrolled in 5th Semester, Islamabad Campus. Coursework: Data Structures &amp; Algorithms, Object-Oriented Programming, Artificial Intelligence, Database Systems, Software Engineering, Linear Algebra, Probability &amp; Statistics.</p>
         </div>
 
-        <!-- Technical Skills -->
-        <div class="space-y-2">
-          <div class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[var(--accent-signal)] hairline-b pb-1">TECHNICAL SKILLS</div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-[var(--text-secondary)]">
-            <div class="space-y-1">
-              <p><strong class="text-[var(--text-primary)]">Languages:</strong> Python, JavaScript, HTML, CSS</p>
-              <p><strong class="text-[var(--text-primary)]">Agentic AI:</strong> LangGraph, LangChain, Groq, OpenAI API, Pydantic</p>
-              <p><strong class="text-[var(--text-primary)]">Automation:</strong> n8n, Make.com</p>
-            </div>
-            <div class="space-y-1">
-              <p><strong class="text-[var(--text-primary)]">Backend &amp; APIs:</strong> FastAPI, Flask, REST APIs, Webhooks, Gmail API, WhatsApp Business API</p>
-              <p><strong class="text-[var(--text-primary)]">Databases:</strong> PostgreSQL, SQLite, Google Sheets</p>
-              <p><strong class="text-[var(--text-primary)]">Infrastructure &amp; Tools:</strong> Git, GitHub, Linux, DigitalOcean, Nginx, Let’s Encrypt</p>
-            </div>
+        <div>
+          <div class="font-bold uppercase tracking-wider text-[var(--ochre)] border-b border-[var(--border)] pb-1 mb-2">Technical Skills</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[var(--text-secondary)]">
+            <div><strong class="text-[var(--text-primary)]">Primary:</strong> Python, JavaScript, HTML, CSS; LangGraph, LangChain, Groq, OpenAI API, Pydantic; n8n, Make.com; FastAPI, Flask, REST APIs, Webhooks.</div>
+            <div><strong class="text-[var(--text-primary)]">Secondary:</strong> Gmail API, WhatsApp Business API; PostgreSQL, SQLite, Google Sheets; Git, GitHub, Linux, DigitalOcean, Nginx, Let’s Encrypt; Agentic Workflows, Multi-Agent Systems, Human-in-the-Loop Governance, API Design.</div>
           </div>
         </div>
 
-        <!-- Projects (Concise summaries matching main page) -->
-        <div class="space-y-3">
-          <div class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[var(--accent-signal)] hairline-b pb-1">PROJECTS</div>
-
-          <div class="space-y-1">
-            <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <div class="font-bold text-sm">BlackSmith | <span class="font-mono-tech text-xs font-normal text-[var(--text-secondary)]">Python, LangGraph, LangChain, Groq, Pydantic, PostgreSQL, Psycopg2</span></div>
-              <div class="font-mono-tech text-xs text-[var(--text-secondary)]">CLI Prototype</div>
-            </div>
-            <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-              Governed customer-support agent separating LLM tool-call proposals (<code class="font-mono-tech">ChatGroq</code>) from execution behind a LangGraph workflow (<code class="font-mono-tech">intake &rarr; classify &rarr; agent_reason &rarr; execute_tools &rarr; draft_response &rarr; check_response &rarr; persist</code>) and a human approval gate.
-              (<a href="https://github.com/oliyaMazhar/blackSmith" target="_blank" rel="noopener noreferrer" class="underline text-[var(--text-primary)]">github.com/oliyaMazhar/blackSmith</a>)
-            </p>
-          </div>
-
-          <div class="space-y-1">
-            <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <div class="font-bold text-sm">Due | <span class="font-mono-tech text-xs font-normal text-[var(--text-secondary)]">Python, FastAPI, OpenAI (gpt-4o-mini), SQLite, Gmail API, pypdf</span></div>
-              <div class="font-mono-tech text-xs text-[var(--text-secondary)]">Prototype</div>
-            </div>
-            <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-              Invoice extraction and bill-tracking dashboard connecting to Gmail via OAuth 2.0 and drag-and-drop PDF upload, extracting structured invoice fields with <code class="font-mono-tech">gpt-4o-mini</code> into a FastAPI + SQLite REST API.
-              (<a href="https://github.com/oliyaMazhar/due" target="_blank" rel="noopener noreferrer" class="underline text-[var(--text-primary)]">github.com/oliyaMazhar/due</a>)
-            </p>
-          </div>
-
-          <div class="space-y-1">
-            <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <div class="font-bold text-sm">ASTS | <span class="font-mono-tech text-xs font-normal text-[var(--text-secondary)]">Python, LangGraph, Groq, Pydantic, JSON</span></div>
-              <div class="font-mono-tech text-xs text-[var(--text-secondary)]">Prototype</div>
-            </div>
-            <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-              Multi-agent support triage prototype coordinating Triage, Specialist (<code class="font-mono-tech">policies.json</code>), and Critic roles in LangGraph to classify test support emails, critique drafts, and simulate Gmail draft creation.
-              (<a href="https://github.com/oliyaMazhar/ASTS" target="_blank" rel="noopener noreferrer" class="underline text-[var(--text-primary)]">github.com/oliyaMazhar/ASTS</a>)
-            </p>
-          </div>
-
-          <div class="space-y-1">
-            <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <div class="font-bold text-sm">VisioSpark | <span class="font-mono-tech text-xs font-normal text-[var(--text-secondary)]">Python, Flask, Werkzeug, requests, SQLite, HTML/CSS/JS</span></div>
-              <div class="font-mono-tech text-xs text-[var(--text-secondary)]">Security Lab</div>
-            </div>
-            <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-              Controlled localhost security lab pairing an intentionally vulnerable employee portal (SQLi, auth bypass, privilege escalation, IDOR, XSS) with a fixed build and a pentesting dashboard exporting JSON/CSV test evidence.
-              (<a href="https://github.com/oliyaMazhar/visiospark-web" target="_blank" rel="noopener noreferrer" class="underline text-[var(--text-primary)]">github.com/oliyaMazhar/visiospark-web</a>)
-            </p>
-          </div>
-
-          <div class="space-y-1">
-            <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <div class="font-bold text-sm">Aivenchy | <span class="font-mono-tech text-xs font-normal text-[var(--text-secondary)]">n8n, WhatsApp Business API, LLM Integration, Linux / Nginx</span></div>
-              <div class="font-mono-tech text-xs text-[var(--text-secondary)]">Case Study</div>
-            </div>
-            <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-              Client-facing WhatsApp automation workflow handling missed-call follow-ups, routine Q&amp;A, conflict-checked appointment booking, and human handoff.
-              (<a href="https://aivenchy.lavenchy.com" target="_blank" rel="noopener noreferrer" class="underline text-[var(--text-primary)]">aivenchy.lavenchy.com</a>)
-            </p>
-          </div>
-
-          <div class="space-y-1">
-            <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <div class="font-bold text-sm">LeadFlow | <span class="font-mono-tech text-xs font-normal text-[var(--text-secondary)]">Make.com, Google Sheets, Gmail, Webhooks</span></div>
-              <div class="font-mono-tech text-xs text-[var(--text-secondary)]">Prototype</div>
-            </div>
-            <p class="text-xs text-[var(--text-secondary)] leading-relaxed">
-              Lead capture and 24-hour follow-up reminder automation connecting website forms to Make.com webhooks, Google Sheets, and Gmail alerts with duplicate-reminder prevention.
-              (<a href="https://github.com/oliyaMazhar/oliyaMazhar.leadflow.github.io" target="_blank" rel="noopener noreferrer" class="underline text-[var(--text-primary)]">github.com/oliyaMazhar/oliyaMazhar.leadflow.github.io</a>)
-            </p>
-          </div>
+        <div class="space-y-2 text-[var(--text-secondary)]">
+          <div class="font-bold uppercase tracking-wider text-[var(--ochre)] border-b border-[var(--border)] pb-1">Projects</div>
+          <p><strong class="text-[var(--text-primary)]">BlackSmith</strong> (May 2026 &ndash; Present) &mdash; Governed customer-support agent separating ChatGroq tool proposals from execution behind a LangGraph workflow, human approval gate, and PostgreSQL persistence.</p>
+          <p><strong class="text-[var(--text-primary)]">Due</strong> (Jul 2026 &ndash; Aug 2026) &mdash; Invoice and bill dashboard importing Gmail OAuth 2.0 PDFs and direct uploads using pypdf, OpenAI gpt-4o-mini, FastAPI, and SQLite.</p>
+          <p><strong class="text-[var(--text-primary)]">ASTS</strong> &mdash; Three-role LangGraph support-triage prototype (Triage, Specialist with policies.json, Critic) with simulated Gmail draft creation.</p>
+          <p><strong class="text-[var(--text-primary)]">VisioSpark</strong> &mdash; Controlled localhost-only Flask security lab comparing vulnerable and remediated portals across SQLi, auth bypass, role-privilege escalation, IDOR, and reflected XSS, with JSON/CSV pentest export.</p>
+          <p><strong class="text-[var(--text-primary)]">Aivenchy</strong> (Jun 2026 &ndash; Jul 2026) &mdash; Client-facing WhatsApp workflow via n8n for missed-call recovery, availability-checked booking, and human specialist handoff.</p>
+          <p><strong class="text-[var(--text-primary)]">LeadFlow</strong> &mdash; Make.com webhook, Google Sheets logging, Gmail confirmation/admin alerts, and 24-hour duplicate-guarded follow-up reminder automation.</p>
         </div>
 
-        <!-- Additional -->
-        <div class="space-y-1">
-          <div class="font-mono-tech text-xs font-bold uppercase tracking-wider text-[var(--accent-signal)] hairline-b pb-1">ADDITIONAL</div>
-          <ul class="list-disc list-inside text-xs text-[var(--text-secondary)] space-y-1">
-            <li><strong class="text-[var(--text-primary)]">GitHub:</strong> Public repositories at <a href="https://github.com/oliyaMazhar" target="_blank" rel="noopener noreferrer" class="underline">github.com/oliyaMazhar</a>.</li>
-            <li><strong class="text-[var(--text-primary)]">Languages:</strong> English (Professional), Urdu (Native).</li>
-          </ul>
+        <div>
+          <div class="font-bold uppercase tracking-wider text-[var(--ochre)] border-b border-[var(--border)] pb-1 mb-1">Additional</div>
+          <p class="text-[var(--text-secondary)]">Open Source: github.com/oliyaMazhar &bull; Portfolio: oliya-mazhar.me &bull; Languages: English (Professional), Urdu (Native).</p>
         </div>
       </div>
     </div>
   </div>
 
   <!-- =====================================================================
-       MODAL 2: COMMAND PALETTE (⌘K / Ctrl+K)
+       MODAL 2: QUICK NAVIGATION PALETTE (⌘K / Ctrl+K)
        ===================================================================== -->
   <div id="modal-command-palette" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cmd-modal-title">
-    <div class="surface-panel w-full max-w-lg shadow-2xl">
-      <div class="px-4 py-3 hairline-b bg-[var(--bg-elevated)] flex items-center justify-between">
-        <span id="cmd-modal-title" class="font-mono-tech text-xs font-bold text-[var(--accent-signal)]">COMMAND PALETTE // QUICK ACTIONS</span>
-        <button type="button" data-close-modal="modal-command-palette" class="btn-chip py-1 px-2 text-[10px]">ESC</button>
+    <div class="exhibit-panel w-full max-w-md overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-[var(--border)] bg-[var(--bg-elevated)] flex items-center justify-between">
+        <span id="cmd-modal-title" class="text-xs font-semibold text-[var(--ochre)]">Quick Navigation</span>
+        <button type="button" data-close-modal="modal-command-palette" class="pill-control py-1 px-2.5 min-h-[28px] text-[11px]">ESC</button>
       </div>
-      <div class="p-3 divide-y divide-[var(--border-hairline)] font-mono-tech text-xs">
-        <button type="button" data-cmd-action="scroll-blacksmith" class="w-full text-left p-3 hover:bg-[var(--bg-interactive)] flex items-center justify-between">
-          <span>01 // Jump to BlackSmith Case Study</span>
-          <span class="text-[var(--accent-signal)]" aria-hidden="true">&rarr;</span>
-        </button>
-        <button type="button" data-cmd-action="step-optimiser" class="w-full text-left p-3 hover:bg-[var(--bg-interactive)] flex items-center justify-between">
-          <span>02 // Step BlackSmith Boundary Simulator</span>
-          <span class="text-[var(--accent-emerald)]">DEMO</span>
-        </button>
-        <button type="button" data-cmd-action="scroll-projects" class="w-full text-left p-3 hover:bg-[var(--bg-interactive)] flex items-center justify-between">
-          <span>03 // Jump to Selected Projects (Due, Aivenchy, ASTS, VisioSpark, LeadFlow)</span>
-          <span class="text-[var(--accent-signal)]" aria-hidden="true">&rarr;</span>
-        </button>
-        <button type="button" data-cmd-action="scroll-stack" class="w-full text-left p-3 hover:bg-[var(--bg-interactive)] flex items-center justify-between">
-          <span>04 // View Technical Stack</span>
-          <span class="text-[var(--accent-signal)]" aria-hidden="true">&rarr;</span>
-        </button>
-        <button type="button" data-cmd-action="scroll-education" class="w-full text-left p-3 hover:bg-[var(--bg-interactive)] flex items-center justify-between">
-          <span>05 // About &amp; COMSATS BSAI</span>
-          <span class="text-[var(--accent-signal)]" aria-hidden="true">&rarr;</span>
-        </button>
-        <button type="button" data-cmd-action="scroll-contact" class="w-full text-left p-3 hover:bg-[var(--bg-interactive)] flex items-center justify-between">
-          <span>06 // Contact</span>
-          <span class="text-[var(--accent-signal)]" aria-hidden="true">&rarr;</span>
-        </button>
-        <button type="button" data-cmd-action="open-cv" class="w-full text-left p-3 hover:bg-[var(--bg-interactive)] flex items-center justify-between">
-          <span>07 // View CV (BSAI 5th Semester)</span>
-          <span class="text-[var(--text-muted)]">MODAL</span>
-        </button>
-        <button type="button" data-cmd-action="toggle-theme" class="w-full text-left p-3 hover:bg-[var(--bg-interactive)] flex items-center justify-between">
-          <span>08 // Toggle Obsidian Dark / Paper Light Theme</span>
-          <span class="text-[var(--text-muted)]">THEME</span>
-        </button>
-        <button type="button" data-cmd-action="copy-email" class="w-full text-left p-3 hover:bg-[var(--bg-interactive)] flex items-center justify-between">
-          <span>09 // Copy Email Address</span>
-          <span class="text-[var(--text-muted)]">COPY</span>
-        </button>
+      <div class="p-2 divide-y divide-[var(--border)] text-sm">
+        <button type="button" data-cmd-action="#section-blacksmith" class="w-full text-left px-4 py-3 rounded-xl hover:bg-[var(--bg-elevated)] flex items-center justify-between cursor-pointer bg-transparent border-0 text-[var(--text-primary)]"><span>01 BlackSmith Exhibition</span><span class="text-[var(--ochre)]">&rarr;</span></button>
+        <button type="button" data-cmd-action="#section-exhibits" class="w-full text-left px-4 py-3 rounded-xl hover:bg-[var(--bg-elevated)] flex items-center justify-between cursor-pointer bg-transparent border-0 text-[var(--text-primary)]"><span>02 Curated Exhibits (Due, ASTS, VisioSpark, Aivenchy, LeadFlow)</span><span class="text-[var(--ochre)]">&rarr;</span></button>
+        <button type="button" data-cmd-action="#section-skills" class="w-full text-left px-4 py-3 rounded-xl hover:bg-[var(--bg-elevated)] flex items-center justify-between cursor-pointer bg-transparent border-0 text-[var(--text-primary)]"><span>03 Technical Skills</span><span class="text-[var(--ochre)]">&rarr;</span></button>
+        <button type="button" data-cmd-action="#section-education" class="w-full text-left px-4 py-3 rounded-xl hover:bg-[var(--bg-elevated)] flex items-center justify-between cursor-pointer bg-transparent border-0 text-[var(--text-primary)]"><span>04 COMSATS Education</span><span class="text-[var(--ochre)]">&rarr;</span></button>
+        <button type="button" data-cmd-action="#section-contact" class="w-full text-left px-4 py-3 rounded-xl hover:bg-[var(--bg-elevated)] flex items-center justify-between cursor-pointer bg-transparent border-0 text-[var(--text-primary)]"><span>05 Contact</span><span class="text-[var(--ochre)]">&rarr;</span></button>
+        <button type="button" data-cmd-action="open-cv" class="w-full text-left px-4 py-3 rounded-xl hover:bg-[var(--bg-elevated)] flex items-center justify-between cursor-pointer bg-transparent border-0 text-[var(--text-primary)]"><span>Inspect Resume</span><span class="text-xs text-[var(--text-muted)]">Modal</span></button>
+        <button type="button" data-cmd-action="toggle-theme" class="w-full text-left px-4 py-3 rounded-xl hover:bg-[var(--bg-elevated)] flex items-center justify-between cursor-pointer bg-transparent border-0 text-[var(--text-primary)]"><span>Switch Nocturne / Parchment Theme</span><span class="text-xs text-[var(--text-muted)]">Theme</span></button>
+        <button type="button" data-cmd-action="copy-email" class="w-full text-left px-4 py-3 rounded-xl hover:bg-[var(--bg-elevated)] flex items-center justify-between cursor-pointer bg-transparent border-0 text-[var(--text-primary)]"><span>Copy Email Address</span><span class="text-xs text-[var(--text-muted)]">Copy</span></button>
       </div>
     </div>
   </div>
